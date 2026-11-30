@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from "react";
-import { trackLoginSuccess, trackSignUp, trackAudioUnlock, trackSignupComplete, markAccountSeen } from "@/lib/analytics";
+import { trackLoginSuccess, trackSignUp, trackAudioUnlock, trackSignupComplete, markAccountSeen, authSignupMethod } from "@/lib/analytics";
 
 export interface AuthUser {
   id: number;
@@ -65,9 +65,10 @@ export function useAuth() {
                 trackSignUp(s);
                 // Completed account signup: callback already upserted the user, /me returned it.
                 // Returning logins also land with ?signup=, so only a browser with no prior account counts.
-                if (!hadAccountBefore) trackSignupComplete({
+                const signupMethod = authSignupMethod(s);
+                if (!hadAccountBefore && signupMethod) trackSignupComplete({
                   submit_id: `auth_${s}_${user.id}`,
-                  method: s,
+                  method: signupMethod,
                   surface: "auth_callback",
                   cta_id: `signup_${s}`,
                   source: s === "google" ? "google_oauth" : "magic_link",

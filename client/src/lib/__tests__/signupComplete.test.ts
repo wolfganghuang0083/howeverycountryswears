@@ -57,7 +57,7 @@ test("success write ({ ok: true }) fires exactly one signup_complete with surfac
   assert.equal(ev[0].params.surface, "blog");
   assert.equal(ev[0].params.cta_id, "blog_footer");
   assert.equal(ev[0].params.source, vars.sourcePath);
-  assert.equal(ev[0].params.method, "email");
+  assert.equal(ev[0].params.method, "join_free");
   assert.equal(ev[0].params.page_type, "blog");
   assert.equal(JSON.stringify(ev[0].params).includes("x@example.test"), false, "no email/PII in params");
 });
@@ -100,4 +100,15 @@ test("auth path: first account on this browser counts, a later login does not", 
   store.clear();
   assert.equal(A.markAccountSeen(), false); // brand-new browser -> useAuth fires signup_complete
   assert.equal(A.markAccountSeen(), true); // returning login -> no event
+});
+
+test("method values: join_free / google / magic_link exactly", () => {
+  assert.equal(A.authSignupMethod("google"), "google");
+  assert.equal(A.authSignupMethod("email"), "magic_link");
+  assert.equal(A.authSignupMethod(null), null);
+  assert.equal(A.authSignupMethod("github"), null);
+  A.trackSignupComplete({ submit_id: "auth_google_1", method: A.authSignupMethod("google")!, surface: "auth_callback" });
+  A.trackSignupComplete({ submit_id: "auth_email_2", method: A.authSignupMethod("email")!, surface: "auth_callback" });
+  A.signupCompleteFromSubscribe({ ok: true }, vars, { submitId: "joinfree_m" }, { surface: "home" });
+  assert.deepEqual(signupEvents().map((e) => e.params.method), ["google", "magic_link", "join_free"]);
 });

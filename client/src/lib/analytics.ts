@@ -491,9 +491,19 @@ export function isSignupWriteSuccess(result: unknown): boolean {
  * `submit_id` is required: the same submit never fires twice. Returns true if the event was sent.
  * No email / PII.
  */
+/** signup_complete `method` values (exactly these three; 數據席 slices join_free for ad stop-loss). */
+export type SignupCompleteMethod = "join_free" | "google" | "magic_link";
+
+/** Maps the auth callback's ?signup= value to the signup_complete method (null = not a signup return). */
+export function authSignupMethod(signupParam: string | null): "google" | "magic_link" | null {
+  if (signupParam === "google") return "google";
+  if (signupParam === "email") return "magic_link";
+  return null;
+}
+
 export function trackSignupComplete(params: {
   submit_id: string;
-  method: string;
+  method: SignupCompleteMethod;
   surface: string;
   cta_id?: string;
   source?: string;
@@ -546,7 +556,7 @@ export function signupCompleteFromSubscribe(
   if (!isSignupWriteSuccess(data) || !context?.submitId) return false;
   return trackSignupComplete({
     submit_id: context.submitId,
-    method: "email",
+    method: "join_free",
     surface: meta.surface,
     cta_id: meta.cta_id,
     source: variables.sourcePath,
