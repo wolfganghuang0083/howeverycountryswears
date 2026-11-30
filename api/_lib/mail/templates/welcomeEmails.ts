@@ -24,11 +24,11 @@ function countryListText(origin: string): string {
 }
 
 function weeklyOptInHtml(optInUrl: string): string {
-  return `<p style="margin:1rem 0 0;font-size:0.9rem;color:#444">Want one swear word a week? <a href="${optInUrl}" style="color:#FF1493;font-weight:700;text-decoration:underline">Confirm weekly email</a> — unsubscribe anytime.</p>`;
+  return `<p style="margin:1rem 0 0;font-size:0.9rem;color:#444">Want <em>Swear Word of the Week</em> emails? <a href="${optInUrl}" style="color:#FF1493;font-weight:700;text-decoration:underline">Confirm your <em>Swear Word of the Week</em> emails</a> — unsubscribe anytime.</p>`;
 }
 
 function weeklyOptInText(optInUrl: string): string {
-  return `Want one swear word a week? Confirm weekly email: ${optInUrl} — unsubscribe anytime.`;
+  return `Want Swear Word of the Week emails? Confirm your Swear Word of the Week emails: ${optInUrl} — unsubscribe anytime.`;
 }
 
 function wrapHtml(title: string, body: string): string {
