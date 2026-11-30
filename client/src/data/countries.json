@@ -1481,14 +1481,14 @@
             {
               "number": 5,
               "emoji": "🧠",
-              "type": "Intelligence Insult",
+              "type": "Friendly Fire",
               "phrase": "Abranteɛ",
               "ipa": "/ɑbrɑntɛ/",
-              "literal": "Foolish person",
-              "feels_like": "Twi for \"dummy\" — slightly more elaborate than \"kwasia\"",
+              "literal": "Young man (often rendered \"young gentleman\")",
+              "feels_like": "A respectful or neutral word for a young man. Tone can turn teasing, much like calling someone \"gentleman\" in English.",
               "status": "Current",
               "register": "Adult",
-              "risk": "⚠️⚠️ Moderate"
+              "risk": "⚠️ Mild"
             },
             {
               "number": 6,
@@ -15768,14 +15768,14 @@
         {
           "number": 5,
           "emoji": "🧠",
-          "type": "Intelligence Insult",
+          "type": "Friendly Fire",
           "phrase": "Abranteɛ",
           "ipa": "/ɑbrɑntɛ/",
-          "literal": "Foolish person",
-          "feels_like": "Twi for \"dummy\" — slightly more elaborate than \"kwasia\"",
+          "literal": "Young man (often rendered \"young gentleman\")",
+          "feels_like": "A respectful or neutral word for a young man. Tone can turn teasing, much like calling someone \"gentleman\" in English.",
           "status": "Current",
           "register": "Adult",
-          "risk": "⚠️⚠️ Moderate"
+          "risk": "⚠️ Mild"
         },
         {
           "number": 6,

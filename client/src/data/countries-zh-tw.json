@@ -1490,14 +1490,14 @@
         {
           "number": 5,
           "emoji": "🧠",
-          "type": "智力侮辱",
+          "type": "友善玩笑",
           "phrase": "Abranteɛ",
           "ipa": "/ɑbrɑntɛ/",
-          "literal": "傻瓜",
-          "feels_like": "特威語中的「傻瓜」——比「kwasia」稍微複雜一些",
+          "literal": "年輕男子（常譯作「年輕紳士」）",
+          "feels_like": "稱呼年輕男子的敬稱或中性詞，語氣有時可帶點調侃，像英文叫人「gentleman」。",
           "status": "現行",
           "register": "成人",
-          "risk": "⚠️⚠️ 中度"
+          "risk": "⚠️ 輕度"
         },
         {
           "number": 6,
@@ -15845,14 +15845,14 @@
             {
               "number": 5,
               "emoji": "🧠",
-              "type": "智力侮辱",
+              "type": "友善玩笑",
               "phrase": "Abranteɛ",
               "ipa": "/ɑbrɑntɛ/",
-              "literal": "傻瓜",
-              "feels_like": "特威語中的「傻瓜」——比「kwasia」稍微複雜一些",
+              "literal": "年輕男子（常譯作「年輕紳士」）",
+              "feels_like": "稱呼年輕男子的敬稱或中性詞，語氣有時可帶點調侃，像英文叫人「gentleman」。",
               "status": "現行",
               "register": "成人",
-              "risk": "⚠️⚠️ 中度"
+              "risk": "⚠️ 輕度"
             },
             {
               "number": 6,
