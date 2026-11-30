@@ -52,7 +52,7 @@ function OptInCheckbox({
         onChange={(e) => setOptIn(e.target.checked)}
         className="mt-0.5 accent-[#FF1493]"
       />
-      <span>Also send me one swear word a week (newsletter). Unsubscribe anytime.</span>
+      <span>Also send me <em>Swear Word of the Week</em> emails (newsletter). Unsubscribe anytime.</span>
     </label>
   );
 }

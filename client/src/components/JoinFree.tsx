@@ -39,9 +39,12 @@ type Props = {
 };
 
 const PRIVACY = "Free. Unsubscribe anytime. We never sell your email.";
-const NEWSLETTER_OPTIN =
-  "Also send me one swear word a week (newsletter). Unsubscribe anytime.";
-const DEFAULT_NEWSLETTER_HEADLINE = "One swear word a week — free";
+const NEWSLETTER_OPTIN = (
+  <>
+    Also send me <em>Swear Word of the Week</em> emails (newsletter). Unsubscribe anytime.
+  </>
+);
+const DEFAULT_NEWSLETTER_HEADLINE = "Swear Word of the Week — free";
 const DEFAULT_NEWSLETTER_MICRO =
   "A phrase plus a cultural note, by email. Free. Unsubscribe anytime. We never sell your email.";
 // DRAFT (商業席): no longer claims audio needs an account.
@@ -355,7 +358,7 @@ export default function JoinFree({
           className={`fixed bottom-0 inset-x-0 z-50 md:hidden border-t-2 border-[#1a1a1a] bg-white shadow-[0_-4px_12px_rgba(0,0,0,0.12)] px-3 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] text-sm font-bold text-[#1a1a1a] ${className}`}
         >
           {/* DRAFT (商業席): audio no longer needs an account */}
-          One swear word a week — free, just your email
+          Swear Word of the Week — free, just your email
         </button>
         {isOpen
           ? createPortal(
