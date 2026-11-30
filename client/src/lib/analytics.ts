@@ -473,6 +473,93 @@ export function trackNewsletterModalOpen(params: {
   });
 }
 
+/** submit_ids that already sent signup_complete in this page load (one event per submit). */
+const signupCompleteFired = new Set<string>();
+
+/** True only for a successful signup write response ({ ok: true }). */
+export function isSignupWriteSuccess(result: unknown): boolean {
+  return Boolean(result && typeof result === "object" && (result as { ok?: unknown }).ok === true);
+}
+
+/**
+ * signup_complete — the completed-signup key event (Albedo final name; newsletter_signup is NOT
+ * this event). Call ONLY after the signup API confirmed a real write:
+ *   - Join free form: trpc newsletter.subscribe resolved with { ok: true } (row upserted)
+ *   - Google / magic-link account: auth callback upserted the user and returned ?signup=google|email
+ *     and /api/auth/me resolved with that user.
+ * Never on modal open, button click, magic-link request, or a failed request.
+ * `submit_id` is required: the same submit never fires twice. Returns true if the event was sent.
+ * No email / PII.
+ */
+export function trackSignupComplete(params: {
+  submit_id: string;
+  method: string;
+  surface: string;
+  cta_id?: string;
+  source?: string;
+  country?: string;
+  marketing_consent?: boolean;
+}): boolean {
+  if (!params.submit_id || signupCompleteFired.has(params.submit_id)) return false;
+  signupCompleteFired.add(params.submit_id);
+  trackEvent("signup_complete", {
+    method: params.method,
+    surface: params.surface,
+    cta_id: params.cta_id,
+    source: params.source,
+    country: params.country,
+    marketing_consent: params.marketing_consent,
+    page_type: getPageTypeFromPath(),
+  });
+  return true;
+}
+
+const ACCOUNT_SEEN_KEY = "hecs_account_seen";
+
+/**
+ * Marks that this browser has had a signed-in account and returns whether it had one BEFORE
+ * this call. The auth callback's ?signup=google|email is also used for returning logins and the
+ * API (unchanged here) does not say "new account", so signup_complete for the auth path only
+ * fires when this browser never had an account before. Storage unavailable => treated as seen
+ * (no event) to avoid over-counting.
+ */
+export function markAccountSeen(): boolean {
+  try {
+    const seen = localStorage.getItem(ACCOUNT_SEEN_KEY) === "1";
+    localStorage.setItem(ACCOUNT_SEEN_KEY, "1");
+    return seen;
+  } catch {
+    return true;
+  }
+}
+
+/**
+ * Join free / newsletter.subscribe success handler body (shared by JoinFree and its test).
+ * Fires signup_complete only for a { ok: true } write response with a per-submit context id.
+ */
+export function signupCompleteFromSubscribe(
+  data: unknown,
+  variables: { sourcePath?: string; marketingConsent?: boolean },
+  context: { submitId?: string } | undefined,
+  meta: { surface: string; cta_id?: string; country?: string },
+): boolean {
+  if (!isSignupWriteSuccess(data) || !context?.submitId) return false;
+  return trackSignupComplete({
+    submit_id: context.submitId,
+    method: "email",
+    surface: meta.surface,
+    cta_id: meta.cta_id,
+    source: variables.sourcePath,
+    country: meta.country,
+    marketing_consent: variables.marketingConsent,
+  });
+}
+
+/** New id per form submit (passed through mutation context). */
+export function newSignupSubmitId(prefix = "submit"): string {
+  return `${prefix}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 10)}`;
+}
+
 /** Fired after subscribe API success. No email / PII. */
 export function trackNewsletterSignup(params: {
   surface: string;

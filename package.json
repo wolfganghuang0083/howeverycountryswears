@@ -8,7 +8,8 @@
     "build": "vite build && node scripts/prerender-blog.mjs html && node scripts/prerender-country-meta.mjs",
     "preview": "vite preview --host",
     "prebuild": "node scripts/prerender-blog.mjs manifest",
-    "prerender:blog": "node scripts/prerender-blog.mjs"
+    "prerender:blog": "node scripts/prerender-blog.mjs",
+    "test": "node --test client/src/lib/__tests__/*.test.ts"
   },
   "dependencies": {
     "@auth/core": "^0.34.3",
