@@ -107,7 +107,7 @@ export default function NewsletterSoftAsk() {
       className="fixed inset-0 z-[120] bg-black/50 backdrop-blur-sm flex items-end sm:items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
-      aria-label="Weekly newsletter"
+      aria-label="Newsletter"
       onClick={dismiss}
     >
       <div

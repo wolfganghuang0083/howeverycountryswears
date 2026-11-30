@@ -58,7 +58,7 @@ export default function SubscribeConfirmedPage() {
             <>
               <CheckCircle2 className="mx-auto mb-4 text-[#32CD32]" size={48} />
               <h1 className="font-display text-3xl text-[#1a1a1a] mb-2">
-                {variant === "optin" ? "You're subscribed to the weekly" : "You're confirmed"}
+                {variant === "optin" ? "You're subscribed to Swear Word of the Week" : "You're confirmed"}
               </h1>
               <p className="text-sm text-[#555] mb-6 leading-relaxed">
                 {variant === "optin"

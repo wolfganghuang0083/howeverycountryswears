@@ -202,7 +202,7 @@ export default function SignupModal({
             <h3 className="font-display text-2xl text-[#1a1a1a] mb-2">Check your email for the magic link</h3>
             <p className="text-sm text-[#555] leading-relaxed">
               Click the link to unlock. Once you do, you're in right away — we also send a welcome email (you don't need to wait for it to play audio).
-              {optIn ? " Weekly note confirmation is included when you verify." : ""}
+              {optIn ? " Swear Word of the Week confirmation is included when you verify." : ""}
             </p>
             {previewMagicUrl ? (
               <p className="mt-3 text-xs break-all">

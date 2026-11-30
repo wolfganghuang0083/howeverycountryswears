@@ -1,4 +1,4 @@
-import { useState, FormEvent, useEffect } from "react";
+import { useState, FormEvent, useEffect, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { Mail, CheckCircle2, Loader2, X, Lock } from "lucide-react";
 import { trpc } from "@/lib/trpc";
@@ -22,7 +22,7 @@ type Props = {
   surface: JoinFreeSurface;
   ctaId: string;
   country?: string;
-  headline?: string;
+  headline?: ReactNode;
   microcopy?: string;
   variant?: Variant;
   mode?: Mode;
@@ -43,10 +43,20 @@ const NEWSLETTER_OPTIN =
   "Also send me one swear word a week (newsletter). Unsubscribe anytime.";
 const DEFAULT_NEWSLETTER_HEADLINE = "One swear word a week — free";
 const DEFAULT_NEWSLETTER_MICRO =
-  "A new country each week, with a short cultural note. Free. Unsubscribe anytime. We never sell your email.";
+  "A phrase plus a cultural note, by email. Free. Unsubscribe anytime. We never sell your email.";
 // DRAFT (商業席): no longer claims audio needs an account.
 const AUDIO_HEADLINE = "Join free — rate phrases and track what you've heard";
 const AUDIO_MICRO = "Enter your email to hear every phrase. No account required.";
+
+
+function headlineAriaLabel(node: ReactNode): string {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(headlineAriaLabel).join("");
+  if (node && typeof node === "object" && "props" in node) {
+    return headlineAriaLabel((node as { props?: { children?: ReactNode } }).props?.children);
+  }
+  return "Join free";
+}
 
 export default function JoinFree({
   surface,
@@ -197,7 +207,7 @@ export default function JoinFree({
           <p className="text-sm text-[#555] leading-relaxed">
             {isAudio
               ? optIn
-                ? "You can play every pronunciation now. We'll email a confirm link for the weekly note when sending is enabled."
+                ? "You can play every pronunciation now. We'll email a confirm link for Swear Word of the Week when sending is enabled."
                 : "You can play every pronunciation now. No newsletter — you can opt in anytime."
               : "Check your inbox for a confirm link when sending is enabled. For now your address is saved."}
           </p>
@@ -353,7 +363,7 @@ export default function JoinFree({
                 className="fixed inset-0 z-[110] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4"
                 role="dialog"
                 aria-modal="true"
-                aria-label={resolvedHeadline}
+                aria-label={headlineAriaLabel(resolvedHeadline)}
                 onClick={() => setOpen(false)}
               >
                 <div
@@ -385,7 +395,7 @@ export default function JoinFree({
         className="fixed inset-0 z-[110] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4"
         role="dialog"
         aria-modal="true"
-        aria-label={resolvedHeadline}
+        aria-label={headlineAriaLabel(resolvedHeadline)}
         onClick={() => setOpen(false)}
       >
         <div
