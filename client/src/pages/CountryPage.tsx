@@ -20,7 +20,8 @@ import {
 } from "@/lib/data";
 import { getRecommendations } from "@/lib/recommendations";
 import { getCountryMeta, applyHeadMeta, SITE_ORIGIN } from "@/lib/countryMeta";
-import { useParams, Link } from "wouter";
+import { useParams, Link, Redirect } from "wouter";
+import NotFound from "@/pages/NotFound";
 import { ArrowLeft, ArrowRight, BookOpen, AlertTriangle, MapPin, Lock, LogIn } from "lucide-react";
 import { motion } from "framer-motion";
 import React, { useEffect, useMemo, useState, useRef } from "react";
@@ -149,19 +150,12 @@ export default function CountryPage() {
     };
   }, [slug, country, isZhTw]);
 
+  if (slug === "czechia") {
+    return <Redirect to={localePath("/country/czech-republic")} replace />;
+  }
+
   if (!country) {
-    return (
-      <Layout>
-        <div className="container py-20 text-center">
-          <h1 className="font-display text-4xl text-[#1a1a1a] mb-4">
-            {isZhTw ? "找不到國家" : "Country Not Found"}
-          </h1>
-          <Link href={localePath("/")} className="text-[#FF1493] font-semibold">
-            {isZhTw ? "回到首頁" : "Back to Home"}
-          </Link>
-        </div>
-      </Layout>
-    );
+    return <NotFound />;
   }
 
   const toneColor = getToneColor(country.tone_dependence);
