@@ -6,7 +6,7 @@ import { trackNewsletterSignup } from "@/lib/analytics";
 import { useAuth } from "@/_core/hooks/useAuth";
 
 /**
- * Post-verify soft ask for weekly newsletter.
+ * Post-verify soft ask for the newsletter.
  * Shows once after signup=google|email when user is not subscribed and did not
  * already opt in during registration (newsletter=1 query or prior consent).
  */
@@ -107,7 +107,7 @@ export default function NewsletterSoftAsk() {
       className="fixed inset-0 z-[120] bg-black/50 backdrop-blur-sm flex items-end sm:items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
-      aria-label="Weekly newsletter"
+      aria-label="Newsletter"
       onClick={dismiss}
     >
       <div
@@ -126,7 +126,7 @@ export default function NewsletterSoftAsk() {
           You're unlocked. We also sent a welcome email.
         </p>
         <h3 className="font-display text-xl text-[#1a1a1a] mb-2 pr-6">
-          Want one swear word a week?
+          Want <em>Swear Word of the Week</em> emails?
         </h3>
         <p className="text-sm text-[#555] leading-relaxed mb-4">
           Pronunciations are ready now — no need to wait on the inbox. Optional short newsletter; unsubscribe anytime.

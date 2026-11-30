@@ -139,14 +139,11 @@ export function resolveRelatedCards(
 
 export function buildRelatedBlogHref(
   blogSlug: string,
-  countrySlug: string,
+  _countrySlug?: string,
 ): string {
-  const params = new URLSearchParams({
-    utm_source: "hecs_country",
-    utm_medium: "related",
-    utm_campaign: `${countrySlug}_hub`,
-  });
-  return `/blog/${blogSlug}/?${params.toString()}`;
+  // On-site links must not carry utm (GA4 session-source overwrite).
+  // Second argument kept so existing call sites stay valid.
+  return `/blog/${blogSlug}/`;
 }
 
 export function buildBookCtaHref(countrySlug: string, asin = BOOK_CTA_ASIN): string {

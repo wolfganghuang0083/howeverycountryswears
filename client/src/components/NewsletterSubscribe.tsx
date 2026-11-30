@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import JoinFree from "@/components/JoinFree";
 
 type Props = {
@@ -7,7 +8,7 @@ type Props = {
   enabled?: boolean;
   surface?: "blog" | "about" | "home" | "country";
   ctaId?: string;
-  headline?: string;
+  headline?: ReactNode;
   microcopy?: string;
 };
 
@@ -21,7 +22,11 @@ export default function NewsletterSubscribe({
   enabled = true,
   surface = "blog",
   ctaId = "blog_end",
-  headline = "Get the weekly cultural swear note",
+  headline = (
+    <>
+      Get <em>Swear Word of the Week</em> emails: a phrase plus a cultural note.
+    </>
+  ),
   microcopy = "Free. Unsubscribe anytime. We never sell your email.",
 }: Props) {
   return (

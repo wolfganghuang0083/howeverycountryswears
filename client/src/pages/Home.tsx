@@ -629,7 +629,7 @@ function HomeContent({ isAuthenticated, memberTier, userRole }: { isAuthenticate
           enabled={!isZhTw}
           surface="home"
           ctaId="home_join_free"
-          headline="Get the weekly cultural swear note"
+          headline={<>Get <em>Swear Word of the Week</em> emails: a phrase plus a cultural note.</>}
           microcopy="Free. Unsubscribe anytime. We never sell your email."
         />
       ) : null}
