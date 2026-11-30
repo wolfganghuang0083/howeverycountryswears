@@ -1484,11 +1484,11 @@
               "type": "Intelligence Insult",
               "phrase": "Abranteɛ",
               "ipa": "/ɑbrɑntɛ/",
-              "literal": "Foolish person",
-              "feels_like": "Twi for \"dummy\" — slightly more elaborate than \"kwasia\"",
+              "literal": "Young man (young gentleman)",
+              "feels_like": "Twi for a young man, a neutral or respectful word. Tone can turn sarcastic, much like calling someone \"gentleman\" in English.",
               "status": "Current",
               "register": "Adult",
-              "risk": "⚠️⚠️ Moderate"
+              "risk": "⚠️ Mild"
             },
             {
               "number": 6,
@@ -15771,11 +15771,11 @@
           "type": "Intelligence Insult",
           "phrase": "Abranteɛ",
           "ipa": "/ɑbrɑntɛ/",
-          "literal": "Foolish person",
-          "feels_like": "Twi for \"dummy\" — slightly more elaborate than \"kwasia\"",
+          "literal": "Young man (young gentleman)",
+          "feels_like": "Twi for a young man, a neutral or respectful word. Tone can turn sarcastic, much like calling someone \"gentleman\" in English.",
           "status": "Current",
           "register": "Adult",
-          "risk": "⚠️⚠️ Moderate"
+          "risk": "⚠️ Mild"
         },
         {
           "number": 6,
