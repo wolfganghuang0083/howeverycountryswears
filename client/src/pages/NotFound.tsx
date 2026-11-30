@@ -2,9 +2,31 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { AlertCircle, Home } from "lucide-react";
 import { useLocation } from "wouter";
+import { useEffect } from "react";
 
 export default function NotFound() {
   const [, setLocation] = useLocation();
+
+  useEffect(() => {
+    const prevTitle = document.title;
+    document.title = "Page not found | How Every Country Swears";
+    let robots = document.head.querySelector('meta[name="robots"]') as HTMLMetaElement | null;
+    const created = !robots;
+    const prevRobots = robots?.getAttribute("content") ?? null;
+    if (!robots) {
+      robots = document.createElement("meta");
+      robots.setAttribute("name", "robots");
+      document.head.appendChild(robots);
+    }
+    robots.setAttribute("content", "noindex, nofollow");
+    return () => {
+      document.title = prevTitle;
+      if (!robots) return;
+      if (created) robots.remove();
+      else if (prevRobots === null) robots.removeAttribute("content");
+      else robots.setAttribute("content", prevRobots);
+    };
+  }, []);
 
   const handleGoHome = () => {
     setLocation("/");
