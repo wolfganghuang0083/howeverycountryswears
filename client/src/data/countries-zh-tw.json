@@ -1490,11 +1490,11 @@
         {
           "number": 5,
           "emoji": "🧠",
-          "type": "友善玩笑",
+          "type": "智力侮辱",
           "phrase": "Abranteɛ",
           "ipa": "/ɑbrɑntɛ/",
-          "literal": "年輕男子（常譯作「年輕紳士」）",
-          "feels_like": "稱呼年輕男子的敬稱或中性詞，語氣有時可帶點調侃，像英文叫人「gentleman」。",
+          "literal": "年輕男子（年輕紳士）",
+          "feels_like": "Twi 稱呼年輕男子的中性詞或敬稱，語氣有時可帶諷，像英文叫人「gentleman」。",
           "status": "現行",
           "register": "成人",
           "risk": "⚠️ 輕度"
@@ -15845,11 +15845,11 @@
             {
               "number": 5,
               "emoji": "🧠",
-              "type": "友善玩笑",
+              "type": "智力侮辱",
               "phrase": "Abranteɛ",
               "ipa": "/ɑbrɑntɛ/",
-              "literal": "年輕男子（常譯作「年輕紳士」）",
-              "feels_like": "稱呼年輕男子的敬稱或中性詞，語氣有時可帶點調侃，像英文叫人「gentleman」。",
+              "literal": "年輕男子（年輕紳士）",
+              "feels_like": "Twi 稱呼年輕男子的中性詞或敬稱，語氣有時可帶諷，像英文叫人「gentleman」。",
               "status": "現行",
               "register": "成人",
               "risk": "⚠️ 輕度"

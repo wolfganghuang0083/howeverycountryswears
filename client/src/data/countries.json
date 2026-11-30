@@ -1481,11 +1481,11 @@
             {
               "number": 5,
               "emoji": "🧠",
-              "type": "Friendly Fire",
+              "type": "Intelligence Insult",
               "phrase": "Abranteɛ",
               "ipa": "/ɑbrɑntɛ/",
-              "literal": "Young man (often rendered \"young gentleman\")",
-              "feels_like": "A respectful or neutral word for a young man. Tone can turn teasing, much like calling someone \"gentleman\" in English.",
+              "literal": "Young man (young gentleman)",
+              "feels_like": "Twi for a young man, a neutral or respectful word. Tone can turn sarcastic, much like calling someone \"gentleman\" in English.",
               "status": "Current",
               "register": "Adult",
               "risk": "⚠️ Mild"
@@ -15768,11 +15768,11 @@
         {
           "number": 5,
           "emoji": "🧠",
-          "type": "Friendly Fire",
+          "type": "Intelligence Insult",
           "phrase": "Abranteɛ",
           "ipa": "/ɑbrɑntɛ/",
-          "literal": "Young man (often rendered \"young gentleman\")",
-          "feels_like": "A respectful or neutral word for a young man. Tone can turn teasing, much like calling someone \"gentleman\" in English.",
+          "literal": "Young man (young gentleman)",
+          "feels_like": "Twi for a young man, a neutral or respectful word. Tone can turn sarcastic, much like calling someone \"gentleman\" in English.",
           "status": "Current",
           "register": "Adult",
           "risk": "⚠️ Mild"
