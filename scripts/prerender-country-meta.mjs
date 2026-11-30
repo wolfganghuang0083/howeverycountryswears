@@ -20,6 +20,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { ogImageUrl } from "./og-batch.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -177,6 +178,8 @@ function webPageLd(c, title, url) {
     name: title,
     url,
     inLanguage: "en",
+    image: ogImageUrl("country", c.slug),
+    primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrl("country", c.slug) },
     about: { "@type": "Place", name: c.name },
     isPartOf: { "@type": "WebSite", name: "How Every Country Swears", url: SITE },
   };
