@@ -5460,8 +5460,8 @@
               "type": "Intelligence Insult",
               "phrase": "Stulbenis",
               "ipa": "/ˈstulbɛnis/",
-              "literal": "Blockhead (lit: wooden post)",
-              "feels_like": "\"Wooden one\" — implying someone's brain is made of lumber. Baltic forestry meets intelligence assessment",
+              "literal": "Fool / idiot",
+              "feels_like": "A common Latvian insult for a stupid person, from the adjective stulbs (\"stupid\"), not a \"wooden post.\"",
               "status": "Current",
               "register": "Adult/Universal",
               "risk": "⚠️⚠️ Moderate"
@@ -5472,8 +5472,8 @@
               "type": "Appearance Attack",
               "phrase": "Neglīts kā cūka",
               "ipa": "/nɛɡˈliːts kaː ˈtsuːkɑ/",
-              "literal": "Sloppy as a pig",
-              "feels_like": "The pig comparison — universal but delivered with Latvian farm-culture specificity",
+              "literal": "Ugly as a pig",
+              "feels_like": "A blunt appearance insult: neglīts means \"ugly\" and cūka means \"pig,\" not \"sloppy.\"",
               "status": "Current",
               "register": "Adult",
               "risk": "⚠️⚠️ Moderate"
@@ -19775,8 +19775,8 @@
           "type": "Intelligence Insult",
           "phrase": "Stulbenis",
           "ipa": "/ˈstulbɛnis/",
-          "literal": "Blockhead (lit: wooden post)",
-          "feels_like": "\"Wooden one\" — implying someone's brain is made of lumber. Baltic forestry meets intelligence assessment",
+          "literal": "Fool / idiot",
+          "feels_like": "A common Latvian insult for a stupid person, from the adjective stulbs (\"stupid\"), not a \"wooden post.\"",
           "status": "Current",
           "register": "Adult/Universal",
           "risk": "⚠️⚠️ Moderate"
@@ -19787,8 +19787,8 @@
           "type": "Appearance Attack",
           "phrase": "Neglīts kā cūka",
           "ipa": "/nɛɡˈliːts kaː ˈtsuːkɑ/",
-          "literal": "Sloppy as a pig",
-          "feels_like": "The pig comparison — universal but delivered with Latvian farm-culture specificity",
+          "literal": "Ugly as a pig",
+          "feels_like": "A blunt appearance insult: neglīts means \"ugly\" and cūka means \"pig,\" not \"sloppy.\"",
           "status": "Current",
           "register": "Adult",
           "risk": "⚠️⚠️ Moderate"

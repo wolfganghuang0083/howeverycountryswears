@@ -5497,8 +5497,8 @@
           "type": "智力侮辱",
           "phrase": "Stulbenis",
           "ipa": "/ˈstulbɛnis/",
-          "literal": "木頭（字面意思：木樁）",
-          "feels_like": "“木頭人”——暗示某人的大腦是木頭做的。波羅的海林業與智力評估的結合",
+          "literal": "傻瓜／白痴",
+          "feels_like": "常見的拉脫維亞智力侮辱，指愚蠢的人，來自形容詞 stulbs（「笨」），不是「木樁」。",
           "status": "現行",
           "register": "成人/通用",
           "risk": "⚠️⚠️ 中度"
@@ -5509,8 +5509,8 @@
           "type": "外貌攻擊",
           "phrase": "Neglīts kā cūka",
           "ipa": "/nɛɡˈliːts kaː ˈtsuːkɑ/",
-          "literal": "像豬一樣邋遢",
-          "feels_like": "豬的比喻——普遍存在，但帶有拉脫維亞農場文化的特殊性",
+          "literal": "像豬一樣醜",
+          "feels_like": "直白的外貌攻擊：neglīts 是「醜」，cūka 是「豬」，不是「邋遢」。",
           "status": "現行",
           "register": "成人",
           "risk": "⚠️⚠️ 中度"
@@ -19824,8 +19824,8 @@
               "type": "智力侮辱",
               "phrase": "Stulbenis",
               "ipa": "/ˈstulbɛnis/",
-              "literal": "木頭（字面意思：木樁）",
-              "feels_like": "“木頭人”——暗示某人的大腦是木頭做的。波羅的海林業與智力評估的結合",
+              "literal": "傻瓜／白痴",
+              "feels_like": "常見的拉脫維亞智力侮辱，指愚蠢的人，來自形容詞 stulbs（「笨」），不是「木樁」。",
               "status": "現行",
               "register": "成人/通用",
               "risk": "⚠️⚠️ 中度"
@@ -19836,8 +19836,8 @@
               "type": "外貌攻擊",
               "phrase": "Neglīts kā cūka",
               "ipa": "/nɛɡˈliːts kaː ˈtsuːkɑ/",
-              "literal": "像豬一樣邋遢",
-              "feels_like": "豬的比喻——普遍存在，但帶有拉脫維亞農場文化的特殊性",
+              "literal": "像豬一樣醜",
+              "feels_like": "直白的外貌攻擊：neglīts 是「醜」，cūka 是「豬」，不是「邋遢」。",
               "status": "現行",
               "register": "成人",
               "risk": "⚠️⚠️ 中度"
