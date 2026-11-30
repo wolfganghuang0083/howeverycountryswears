@@ -12,22 +12,23 @@ export const DEFAULT_OG_IMAGE =
 export const OG_W = 1200;
 export const OG_H = 630;
 
-// layout: "union" = Union Jack motif, "ensign" = Union canton + stars (AU/NZ), "h" = horizontal stripes (top→bottom), "v" = vertical stripes (left→right), "disc" = Japan.
-// weights: relative stripe sizes (Spain 1:2:1).
+// layout: "us" = Stars and Stripes, "union" = Union Jack, "ensign" = blue ensign with Union Jack
+// canton + Southern Cross (AU/NZ), "h"/"v" = horizontal/vertical stripes, "disc" = Japan.
+// ratio = official height / width (drawn at that ratio). weights = relative stripe sizes.
+// Spain and Peru use their official plain civil flags; Mexico gets a simplified central emblem.
 export const FLAGS = {
-  "united-states": { layout: "h", colors: ["#B22234", "#FFFFFF", "#B22234", "#FFFFFF", "#B22234", "#FFFFFF", "#B22234"], canton: "#3C3B6E" },
-  "united-kingdom": { layout: "union", colors: ["#012169", "#FFFFFF", "#C8102E"] },
-  // Union canton on top, stars below (simplified Southern Cross).
-  australia: { layout: "ensign", colors: ["#012169", "#FFFFFF", "#E4002B"], stars: "#FFFFFF" },
-  germany: { layout: "h", colors: ["#000000", "#DD0000", "#FFCE00"] },
-  france: { layout: "v", colors: ["#0055A4", "#FFFFFF", "#EF4135"] },
-  spain: { layout: "h", colors: ["#AA151B", "#F1BF00", "#AA151B"], weights: [1, 2, 1] },
-  italy: { layout: "v", colors: ["#009246", "#FFFFFF", "#CE2B37"] },
-  japan: { layout: "disc", colors: ["#FFFFFF", "#BC002D"] },
-  mexico: { layout: "v", colors: ["#006847", "#FFFFFF", "#CE1126"] },
-  "new-zealand": { layout: "ensign", colors: ["#012169", "#FFFFFF", "#C8102E"], stars: "#C8102E" },
-  peru: { layout: "v", colors: ["#D91023", "#FFFFFF", "#D91023"] },
-  netherlands: { layout: "h", colors: ["#AE1C28", "#FFFFFF", "#21468B"] },
+  "united-states": { layout: "us", ratio: 10 / 19 },
+  "united-kingdom": { layout: "union", ratio: 1 / 2, colors: ["#012169", "#FFFFFF", "#C8102E"] },
+  australia: { layout: "ensign", ratio: 1 / 2 },
+  "new-zealand": { layout: "ensign", ratio: 1 / 2 },
+  germany: { layout: "h", ratio: 3 / 5, colors: ["#000000", "#DD0000", "#FFCE00"] },
+  france: { layout: "v", ratio: 2 / 3, colors: ["#002395", "#FFFFFF", "#ED2939"] },
+  spain: { layout: "h", ratio: 2 / 3, colors: ["#AA151B", "#F1BF00", "#AA151B"], weights: [1, 2, 1] },
+  italy: { layout: "v", ratio: 2 / 3, colors: ["#009246", "#FFFFFF", "#CE2B37"] },
+  japan: { layout: "disc", ratio: 2 / 3 },
+  mexico: { layout: "v", ratio: 4 / 7, colors: ["#006847", "#FFFFFF", "#CE1126"], emblem: true },
+  peru: { layout: "v", ratio: 2 / 3, colors: ["#D91023", "#FFFFFF", "#D91023"] },
+  netherlands: { layout: "h", ratio: 2 / 3, colors: ["#AE1C28", "#FFFFFF", "#21468B"] },
 };
 
 // 10 country pages: popular, not book-locked, not on the avoid/fix list (EE, GH, KE, LV, KR).
@@ -44,13 +45,14 @@ export const OG_COUNTRIES = {
   "new-zealand": "Kiwi banter stays mild until it doesn't. Recognize it, don't use it.",
 };
 
-// 5 live (draft:false) EN blog posts -> the country shown on the card + its line.
+// 5 live (draft:false) EN blog posts -> country shown on the card. The card text is the post's
+// own title (from client/src/data/blog-posts.json), not the country page's recognition line.
 export const OG_POSTS = {
-  "peru-swears-recognition-guide-1": { country: "peru", line: "Peruvian slang shifts with city and tone. Recognize it, don't repeat it." },
-  "spain-swears-recognition-guide-1": { country: "spain", line: "In Spain swearing is punctuation. Recognize the rhythm, don't join in." },
-  "united-kingdom-swears-recognition-guide-3": { country: "united-kingdom", line: "In the UK the insult is often the friendly part. Recognize it, don't copy it." },
-  "united-states-swears-recognition-guide-5": { country: "united-states", line: "Same word, five tones. Learn which one you just heard." },
-  "netherlands-swears-recognition-guide-4": { country: "netherlands", line: "Dutch insults borrow from old diseases. Recognize them; never aim them." },
+  "peru-swears-recognition-guide-1": { country: "peru" },
+  "spain-swears-recognition-guide-1": { country: "spain" },
+  "united-kingdom-swears-recognition-guide-3": { country: "united-kingdom" },
+  "united-states-swears-recognition-guide-5": { country: "united-states" },
+  "netherlands-swears-recognition-guide-4": { country: "netherlands" },
 };
 
 export const BANNED_WORDS = /\b(unlock\w*|price\w*|pricing|weekly)\b/i;

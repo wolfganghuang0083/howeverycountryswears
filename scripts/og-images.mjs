@@ -63,49 +63,86 @@ function wrap(text, max) {
   return lines;
 }
 
-function star(cx, cy, r, fill, stroke) {
+// ------------------------------------------------------------------ flags
+// Every flag is drawn at its official aspect ratio (FLAGS[slug].ratio = height/width) inside the
+// left panel, with the site's pop-art border + pink offset shadow.
+
+/** n-pointed star centred at (cx, cy); inner radius ratio by point count. */
+function star(cx, cy, r, fill, { points = 5, stroke = null, sw = 0 } = {}) {
+  const inner = points === 7 ? 0.45 : 0.382;
   const pts = [];
-  for (let i = 0; i < 10; i++) {
-    const a = -Math.PI / 2 + (i * Math.PI) / 5;
-    const rr = i % 2 ? r * 0.42 : r;
-    pts.push(`${(cx + rr * Math.cos(a)).toFixed(1)},${(cy + rr * Math.sin(a)).toFixed(1)}`);
+  for (let i = 0; i < points * 2; i++) {
+    const a = -Math.PI / 2 + (i * Math.PI) / points;
+    const rr = i % 2 ? r * inner : r;
+    pts.push(`${(cx + rr * Math.cos(a)).toFixed(2)},${(cy + rr * Math.sin(a)).toFixed(2)}`);
   }
-  return `<polygon points="${pts.join(" ")}" fill="${fill}"${stroke ? ` stroke="${stroke}" stroke-width="${(r * 0.18).toFixed(1)}"` : ""}/>`;
+  return `<polygon points="${pts.join(" ")}" fill="${fill}"${stroke ? ` stroke="${stroke}" stroke-width="${sw.toFixed(2)}" paint-order="stroke"` : ""}/>`;
 }
 
-function unionSvg(x, y, w, h, [blue, white, red], id) {
-  const t = Math.min(w, h);
+/**
+ * Union Jack in a 2:1 box (x, y, w, h). Widths in units of h/30 (official 30x60 pattern):
+ * St Andrew white saltire 6; St Patrick red saltire 2, counterchanged (offset to one side of the
+ * diagonal: broad white 3 / red 2 / narrow white 1, pinwheel order); St George white cross 10, red 6.
+ */
+export function unionSvg(x, y, w, h, [blue, white, red], id) {
+  const u = h / 30;
+  const cx = x + w / 2, cy = y + h / 2;
+  const corners = [[x, y], [x + w, y], [x + w, y + h], [x, y + h]];
+  const arms = corners.map(([kx, ky]) => {
+    const dx = kx - cx, dy = ky - cy, len = Math.hypot(dx, dy);
+    const nx = dy / len, ny = -dx / len; // d rotated 90° counter-clockwise (screen coords)
+    const o = 2 * u;
+    const P = (px, py) => `${px.toFixed(2)},${py.toFixed(2)}`;
+    return `<polygon points="${P(cx, cy)} ${P(kx, ky)} ${P(kx + nx * o, ky + ny * o)} ${P(cx + nx * o, cy + ny * o)}" fill="${red}"/>`;
+  });
   return (
     `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}"/></clipPath>` +
     `<g clip-path="url(#${id})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${blue}"/>` +
-    `<path d="M${x},${y} L${x + w},${y + h} M${x + w},${y} L${x},${y + h}" stroke="${white}" stroke-width="${(t * 0.2).toFixed(1)}"/>` +
-    `<path d="M${x},${y} L${x + w},${y + h} M${x + w},${y} L${x},${y + h}" stroke="${red}" stroke-width="${(t * 0.066).toFixed(1)}"/>` +
-    `<rect x="${x}" y="${y + h / 2 - t / 6}" width="${w}" height="${t / 3}" fill="${white}"/>` +
-    `<rect x="${x + w / 2 - t / 6}" y="${y}" width="${t / 3}" height="${h}" fill="${white}"/>` +
-    `<rect x="${x}" y="${y + h / 2 - t / 10}" width="${w}" height="${t / 5}" fill="${red}"/>` +
-    `<rect x="${x + w / 2 - t / 10}" y="${y}" width="${t / 5}" height="${h}" fill="${red}"/></g>`
+    `<path d="M${x},${y} L${x + w},${y + h} M${x + w},${y} L${x},${y + h}" stroke="${white}" stroke-width="${(6 * u).toFixed(2)}"/>` +
+    arms.join("") +
+    `<rect x="${x}" y="${cy - 5 * u}" width="${w}" height="${10 * u}" fill="${white}"/>` +
+    `<rect x="${cx - 5 * u}" y="${y}" width="${10 * u}" height="${h}" fill="${white}"/>` +
+    `<rect x="${x}" y="${cy - 3 * u}" width="${w}" height="${6 * u}" fill="${red}"/>` +
+    `<rect x="${cx - 3 * u}" y="${y}" width="${6 * u}" height="${h}" fill="${red}"/></g>`
   );
 }
 
-function flagSvg(flag, w, h) {
+/** US: 13 stripes, canton 0.4 of the width over 7 stripes, 50 stars in 9 rows (6/5 alternating). */
+function usSvg(x, y, w, h) {
   const out = [];
-  if (flag.layout === "union") return unionSvg(0, 0, w, h, flag.colors, "u1");
-  if (flag.layout === "ensign") {
-    out.push(`<rect x="0" y="0" width="${w}" height="${h}" fill="${flag.colors[0]}"/>`);
-    out.push(unionSvg(0, 0, w, Math.round(h * 0.42), flag.colors, "u2"));
-    const white = flag.colors[1];
-    const nz = flag.stars !== white;
-    const s = (cx, cy, r) => star(cx, cy, r, flag.stars, nz ? white : null);
-    if (!nz) out.push(star(w * 0.3, h * 0.66, 34, white)); // Commonwealth star
-    out.push(s(w * 0.72, h * 0.56, 20), s(w * 0.56, h * 0.72, 20), s(w * 0.86, h * 0.7, 20), s(w * 0.72, h * 0.9, 22));
-    if (!nz) out.push(star(w * 0.79, h * 0.78, 11, white));
-    return out.join("");
+  const sh = h / 13;
+  for (let i = 0; i < 13; i++) out.push(`<rect x="${x}" y="${(y + i * sh).toFixed(2)}" width="${w}" height="${(sh + 0.3).toFixed(2)}" fill="${i % 2 ? "#FFFFFF" : "#B22234"}"/>`);
+  const cw = w * 0.4, ch = sh * 7;
+  out.push(`<rect x="${x}" y="${y}" width="${cw.toFixed(2)}" height="${ch.toFixed(2)}" fill="#3C3B6E"/>`);
+  const r = (h * 0.0616) / 2;
+  for (let row = 0; row < 9; row++) {
+    const cols = row % 2 ? [2, 4, 6, 8, 10] : [1, 3, 5, 7, 9, 11];
+    for (const c of cols) out.push(star(x + (c * cw) / 12, y + ((row + 1) * ch) / 10, r, "#FFFFFF"));
   }
-  if (flag.layout === "disc") {
-    out.push(`<rect x="0" y="0" width="${w}" height="${h}" fill="${flag.colors[0]}"/>`);
-    out.push(`<circle cx="${w / 2}" cy="${h / 2}" r="${Math.round(w * 0.3)}" fill="${flag.colors[1]}"/>`);
-    return out.join("");
+  return out.join("");
+}
+
+/** Australia / New Zealand: blue ensign, Union Jack in the upper hoist quarter + stars. */
+function ensignSvg(x, y, w, h, slug) {
+  const out = [`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#012169"/>`];
+  out.push(unionSvg(x, y, w / 2, h / 2, ["#012169", "#FFFFFF", "#C8102E"], `u_${slug}`));
+  const X = (f) => x + f * w, Y = (f) => y + f * h;
+  if (slug === "australia") {
+    out.push(star(X(0.25), Y(0.75), h * 0.15, "#FFFFFF", { points: 7 })); // Commonwealth Star
+    // Southern Cross: Alpha, Beta, Gamma, Delta (7-pointed) + Epsilon (5-pointed)
+    for (const [fx, fy] of [[0.75, 0.8333], [0.6333, 0.4583], [0.75, 0.1667], [0.8667, 0.4]])
+      out.push(star(X(fx), Y(fy), h / 14, "#FFFFFF", { points: 7 }));
+    out.push(star(X(0.8083), Y(0.5833), h / 24, "#FFFFFF"));
+  } else {
+    // NZ Southern Cross: four red 5-pointed stars with white outline.
+    for (const [fx, fy, d] of [[0.75, 0.8, 0.1], [0.6667, 0.4667, 0.0833], [0.75, 0.1667, 0.0833], [0.8583, 0.4, 0.075]])
+      out.push(star(X(fx), Y(fy), (h * d) / 2, "#C8102E", { stroke: "#FFFFFF", sw: h * 0.012 }));
   }
+  return out.join("");
+}
+
+function stripesSvg(flag, x, y, w, h) {
+  const out = [];
   const weights = flag.weights || flag.colors.map(() => 1);
   const total = weights.reduce((a, b) => a + b, 0);
   let pos = 0;
@@ -113,51 +150,114 @@ function flagSvg(flag, w, h) {
     const size = ((flag.layout === "v" ? w : h) * weights[i]) / total;
     out.push(
       flag.layout === "v"
-        ? `<rect x="${pos.toFixed(2)}" y="0" width="${(size + 0.5).toFixed(2)}" height="${h}" fill="${col}"/>`
-        : `<rect x="0" y="${pos.toFixed(2)}" width="${w}" height="${(size + 0.5).toFixed(2)}" fill="${col}"/>`,
+        ? `<rect x="${(x + pos).toFixed(2)}" y="${y}" width="${(size + 0.3).toFixed(2)}" height="${h}" fill="${col}"/>`
+        : `<rect x="${x}" y="${(y + pos).toFixed(2)}" width="${w}" height="${(size + 0.3).toFixed(2)}" fill="${col}"/>`,
     );
     pos += size;
   });
-  if (flag.canton) out.push(`<rect x="0" y="0" width="${Math.round(w * 0.62)}" height="${Math.round((h * 4) / 7)}" fill="${flag.canton}"/>`);
   return out.join("");
 }
 
-/** Card copy is exactly: brand, (blog tag), country name, risk range, one recognition line. */
-export function cardSvg({ country, line, kind }) {
-  const flag = FLAGS[country.slug];
-  if (!flag) throw new Error(`[og] no flag colors for ${country.slug}`);
-  if (BANNED_WORDS.test(line) || BANNED_WORDS.test(country.name)) throw new Error(`[og] banned word in copy for ${country.slug}`);
+function flagBody(flag, slug, x, y, w, h) {
+  switch (flag.layout) {
+    case "us": return usSvg(x, y, w, h);
+    case "union": return unionSvg(x, y, w, h, flag.colors, "u_main");
+    case "ensign": return ensignSvg(x, y, w, h, slug);
+    case "disc":
+      return `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#FFFFFF"/><circle cx="${x + w / 2}" cy="${y + h / 2}" r="${(h * 0.3).toFixed(2)}" fill="#BC002D"/>`;
+    default:
+      return (
+        stripesSvg(flag, x, y, w, h) +
+        (flag.emblem
+          ? `<g><ellipse cx="${x + w / 2}" cy="${y + h * 0.5}" rx="${(h * 0.14).toFixed(2)}" ry="${(h * 0.16).toFixed(2)}" fill="none" stroke="#3A7D32" stroke-width="${(h * 0.035).toFixed(2)}" stroke-dasharray="${(h * 0.05).toFixed(2)} ${(h * 0.02).toFixed(2)}"/>` +
+            `<ellipse cx="${x + w / 2}" cy="${y + h * 0.48}" rx="${(h * 0.075).toFixed(2)}" ry="${(h * 0.1).toFixed(2)}" fill="#8C5A2B"/></g>`
+          : "")
+      );
+  }
+}
+
+/** Left panel (panelW x OG_H): flag at its official ratio, centred, border + pink offset shadow. */
+function flagPanel(flag, slug, panelW) {
+  const w = panelW - 64;
+  const h = Math.round(w * flag.ratio);
+  const x = 28, y = Math.round((OG_H - h) / 2) - 6;
+  return (
+    `<rect x="0" y="0" width="${panelW}" height="${OG_H}" fill="#241C17"/>` +
+    `<rect x="${x + 12}" y="${y + 12}" width="${w}" height="${h}" fill="${PINK}"/>` +
+    flagBody(flag, slug, x, y, w, h) +
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#FFFFFF" stroke-width="4"/>`
+  );
+}
+
+function assertClean(text, country) {
+  if (BANNED_WORDS.test(text)) throw new Error(`[og] banned word in copy for ${country.slug}: ${text}`);
+  const low = text.toLowerCase();
   for (const k of country.cards) {
     const p = String(k.phrase || "").trim();
-    if (p.length >= 3 && line.toLowerCase().includes(p.toLowerCase())) throw new Error(`[og] card phrase text in line for ${country.slug}`);
+    if (p.length >= 3 && low.includes(p.toLowerCase())) throw new Error(`[og] card phrase text in copy for ${country.slug}`);
   }
+}
+
+/** Wrap to maxLines; if it overflows, cut at a word boundary and add an ellipsis. */
+export function wrapClamp(text, max, maxLines) {
+  const lines = wrap(text, max);
+  if (lines.length <= maxLines) return lines;
+  const kept = lines.slice(0, maxLines);
+  let last = kept[maxLines - 1];
+  while (last.length > max - 1) last = last.replace(/\s*\S+$/, "");
+  kept[maxLines - 1] = last.replace(/[\s,:;–—-]+$/, "") + "…";
+  return kept;
+}
+
+/**
+ * Country card: brand, country name, risk range, one recognition line.
+ * Blog card:    brand + "HECS BLOG", post title (wrapped/clamped), country name, risk range.
+ */
+export function cardSvg({ country, line, title, kind }) {
+  const flag = FLAGS[country.slug];
+  if (!flag) throw new Error(`[og] no flag for ${country.slug}`);
+  assertClean(country.name, country);
   const risk = riskRange(country);
   const FW = 380;
   const X = FW + 60;
   const AVAIL = OG_W - X - 50;
-  const name = country.name.toUpperCase();
-  const nameSize = Math.min(128, Math.floor(AVAIL / (name.length * 0.46)));
-  const lines = wrap(line, 34).slice(0, 3);
-  const seg = 128, gap = 10, segY = 345;
-  const meter = LEVELS.map((lvl, i) => {
-    const on = risk && i >= risk.min && i <= risk.max;
-    const x = X + i * (seg + gap);
-    return (
-      `<rect x="${x}" y="${segY}" width="${seg}" height="22" rx="4" fill="${on ? PINK : "#3A322C"}"/>` +
-      `<text x="${x + seg / 2}" y="${segY + 50}" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="17" fill="${on ? "#FFFFFF" : "#7A6F66"}">${lvl.toUpperCase()}</text>`
-    );
-  }).join("");
   const riskLabel = risk ? (risk.min === risk.max ? LEVELS[risk.min] : `${LEVELS[risk.min]} to ${LEVELS[risk.max]}`) : "Varies";
+  const meter = (segY) =>
+    LEVELS.map((lvl, i) => {
+      const on = risk && i >= risk.min && i <= risk.max;
+      const x = X + i * (128 + 10);
+      return (
+        `<rect x="${x}" y="${segY}" width="128" height="22" rx="4" fill="${on ? PINK : "#3A322C"}"/>` +
+        `<text x="${x + 64}" y="${segY + 50}" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="17" fill="${on ? "#FFFFFF" : "#7A6F66"}">${lvl.toUpperCase()}</text>`
+      );
+    }).join("") +
+    `<text x="${X}" y="${segY - 16}" font-family="DejaVu Sans" font-weight="bold" font-size="20" letter-spacing="1" fill="#B8ADA3">RISK: ${xml(riskLabel.toUpperCase())}</text>`;
+  const name = country.name.toUpperCase();
+  let body;
+  if (kind === "blog") {
+    if (!title) throw new Error(`[og] blog card needs a title (${country.slug})`);
+    assertClean(title, country);
+    const tl = wrapClamp(title, 30, 3);
+    const nameSize = Math.min(64, Math.floor(AVAIL / (name.length * 0.46)));
+    body =
+      `<text x="${X}" y="122" font-family="DejaVu Sans" font-weight="bold" font-size="19" letter-spacing="1" fill="#B8ADA3">HECS BLOG</text>` +
+      tl.map((l, i) => `<text x="${X}" y="${180 + i * 50}" font-family="DejaVu Sans" font-weight="bold" font-size="38" fill="#FFF7EF">${xml(l)}</text>`).join("") +
+      `<text x="${X}" y="${180 + tl.length * 50 + 52}" font-family="Bangers" font-size="${nameSize}" letter-spacing="1" fill="#FFFFFF">${xml(name)}</text>` +
+      meter(470);
+  } else {
+    assertClean(line, country);
+    const nameSize = Math.min(128, Math.floor(AVAIL / (name.length * 0.46)));
+    body =
+      `<text x="${X}" y="${118 + nameSize * 0.95}" font-family="Bangers" font-size="${nameSize}" letter-spacing="1" fill="#FFFFFF">${xml(name)}</text>` +
+      meter(345) +
+      wrap(line, 34).slice(0, 3).map((l, i) => `<text x="${X}" y="${468 + i * 44}" font-family="DejaVu Sans" font-weight="bold" font-size="33" fill="#FFF7EF">${xml(l)}</text>`).join("");
+  }
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${OG_W}" height="${OG_H}" viewBox="0 0 ${OG_W} ${OG_H}">
 <rect width="${OG_W}" height="${OG_H}" fill="${INK}"/>
-<g>${flagSvg(flag, FW, OG_H)}</g>
+<g>${flagPanel(flag, country.slug, FW)}</g>
 <rect x="${FW}" y="0" width="14" height="${OG_H}" fill="${PINK}"/>
 <text x="${X}" y="82" font-family="Bangers" font-size="40" letter-spacing="2" fill="${PINK}">HOW EVERY COUNTRY SWEARS</text>
-${kind === "blog" ? `<text x="${X}" y="118" font-family="DejaVu Sans" font-weight="bold" font-size="19" letter-spacing="1" fill="#B8ADA3">HECS BLOG · RECOGNITION GUIDE</text>` : ""}
-<text x="${X}" y="${118 + nameSize * 0.95}" font-family="Bangers" font-size="${nameSize}" letter-spacing="1" fill="#FFFFFF">${xml(name)}</text>
-<text x="${X}" y="${segY - 16}" font-family="DejaVu Sans" font-weight="bold" font-size="20" letter-spacing="1" fill="#B8ADA3">RISK: ${xml(riskLabel.toUpperCase())}</text>
-${meter}
-${lines.map((l, i) => `<text x="${X}" y="${468 + i * 44}" font-family="DejaVu Sans" font-weight="bold" font-size="33" fill="#FFF7EF">${xml(l)}</text>`).join("\n")}
+${body}
 <text x="${X}" y="${OG_H - 26}" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="${PINK}">howeverycountryswears.com</text>
 </svg>`;
 }
@@ -191,8 +291,11 @@ export function batchJobs() {
     if (isLocked(c)) throw new Error(`[og] ${slug} is book-locked; not allowed in batch`);
     jobs.push({ kind: "country", slug, rel: ogImagePath("country", slug), country: c, line });
   }
+  const posts = JSON.parse(fs.readFileSync(path.join(DATA, "blog-posts.json"), "utf8"));
   for (const [slug, v] of Object.entries(OG_POSTS)) {
-    jobs.push({ kind: "blog", slug, rel: ogImagePath("blog", slug), country: get(v.country), line: v.line });
+    const post = posts.find((p) => p.slug === slug && (p.lang || "en") === "en");
+    if (!post || post.draft) throw new Error(`[og] ${slug} is not a live EN post`);
+    jobs.push({ kind: "blog", slug, rel: ogImagePath("blog", slug), country: get(v.country), title: post.title });
   }
   return jobs;
 }
@@ -296,7 +399,7 @@ function patchHeads() {
       html = setMeta(html, "name", "twitter:title", post.title);
       html = setMeta(html, "name", "twitter:description", post.description || "");
       const p = post.lang === "es" ? null : ogImagePath("blog", post.slug);
-      if (p) { img = SITE + p; alt = `${countryName.get(OG_POSTS[post.slug].country)}: recognize it, don't use it. How Every Country Swears`; }
+      if (p) { img = SITE + p; alt = `${post.title} (${countryName.get(OG_POSTS[post.slug].country)}). HECS Blog`; }
     } else if (rel === "blog" || rel === "es/blog") {
       // Blog indexes: own title/description/url instead of the homepage ones.
       html = setMeta(html, "property", "og:title", getTitle(html));
