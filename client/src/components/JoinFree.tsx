@@ -7,6 +7,8 @@ import {
   trackNewsletterModalOpen,
   trackNewsletterSignup,
   trackNewsletterSubscribeSubmit,
+  signupCompleteFromSubscribe,
+  newSignupSubmitId,
   trackWelcomeEmailQueued,
   getPageTypeFromPath,
 } from "@/lib/analytics";
@@ -123,9 +125,17 @@ export default function JoinFree({
   }, [isModal, isOpen, surface, ctaId]);
 
   const mutation = trpc.newsletter.subscribe.useMutation({
-    onSuccess: (data) => {
+    // One submit id per mutate() call, so signup_complete fires at most once per submit.
+    onMutate: () => ({ submitId: newSignupSubmitId("joinfree") }),
+    onSuccess: (data, variables, context) => {
       const consented =
         isAudio ? optIn : true; // newsletter mode always consents
+      // Completed signup: only after the subscribe API returned { ok: true } (row written).
+      signupCompleteFromSubscribe(data, variables, context, {
+        surface,
+        cta_id: ctaId,
+        country: surface === "country" || surface === "graycard" ? country : undefined,
+      });
       trackNewsletterSubscribeSubmit({
         country,
         locale,
@@ -179,6 +189,7 @@ export default function JoinFree({
 
   const onSubmit = (e: FormEvent) => {
     e.preventDefault();
+    if (mutation.isPending) return; // no second write while the first submit is in flight
     setError(null);
     trackNewsletterCtaClick({
       surface,
