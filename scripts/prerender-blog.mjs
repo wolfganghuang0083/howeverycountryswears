@@ -8,6 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { ogImageUrl } from "./og-batch.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -398,6 +399,7 @@ function loadPosts() {
         description,
         pill: data.pill || "",
         date: data.date || "",
+        updated: data.updated || data.dateModified || "",
         lang: data.lang || "en",
         draft,
         countries,
@@ -435,7 +437,12 @@ function blogPostingLd(post) {
     "@type": "BlogPosting",
     headline: post.title,
     description: post.description,
+    image: [ogImageUrl((post.lang || "en") === "en" ? "blog" : "", post.slug)],
     datePublished: post.date || undefined,
+    dateModified: post.updated || post.date || undefined,
+    author: { "@type": "Organization", name: "How Every Country Swears", url: SITE },
+    publisher: { "@type": "Organization", name: "How Every Country Swears", url: SITE },
+    mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${postPath(post)}/` },
     inLanguage: post.lang || "en",
     url: `${SITE}${postPath(post)}/`,
     isAccessibleForFree: true,
@@ -549,7 +556,7 @@ function injectIntoShell(
       html = html.replace(/<\/head>/i, `${robots}</head>`);
     }
   }
-  const ldTag = `<script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n</script>\n`;
+  const ldTag = `<script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2).replace(/</g, "\\u003c")}\n</script>\n`;
   html = html.replace(/<\/head>/i, `${ldTag}</head>`);
 
   const rootInner = `<div id="blog-ssg" data-blog-prerender="true">\n${bodyInner}\n</div>`;
@@ -1013,6 +1020,11 @@ function writeWaveACountryHtml(shell, posts) {
         "@type": "WebPage",
         name: `${g.label} Swear Words`,
         url,
+        inLanguage: "en",
+        image: ogImageUrl("country", g.country),
+        primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrl("country", g.country) },
+        about: { "@type": "Place", name: g.label },
+        isPartOf: { "@type": "WebSite", name: "How Every Country Swears", url: SITE },
         hasPart: [...shown, ...around.map((x) => x.post)].map((p) => ({
           "@type": "BlogPosting",
           headline: p.title,
