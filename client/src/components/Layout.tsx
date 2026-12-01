@@ -288,6 +288,26 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 {locale === "zh-tw" ? "聯絡我們" : "Contact"}
               </a>
               <span>&middot;</span>
+              <a
+                href="https://www.instagram.com/howeverycountryswears/"
+                target="_blank"
+                rel="me noopener"
+                aria-label="How Every Country Swears on Instagram"
+                className="hover:text-gray-300 no-underline transition-colors"
+              >
+                Instagram
+              </a>
+              <span>&middot;</span>
+              <a
+                href="https://www.threads.com/@howeverycountryswears"
+                target="_blank"
+                rel="me noopener"
+                aria-label="How Every Country Swears on Threads"
+                className="hover:text-gray-300 no-underline transition-colors"
+              >
+                Threads
+              </a>
+              <span>&middot;</span>
               <span className="hover:text-gray-300 cursor-default">{t("footer.privacy")}</span>
             </div>
           </div>
