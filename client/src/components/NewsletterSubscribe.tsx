@@ -10,6 +10,12 @@ type Props = {
   ctaId?: string;
   headline?: ReactNode;
   microcopy?: string;
+  submitLabel?: string;
+  privacy?: string;
+  placement?: string;
+  showBookLink?: boolean;
+  sectionId?: string;
+  className?: string;
 };
 
 /**
@@ -28,9 +34,15 @@ export default function NewsletterSubscribe({
     </>
   ),
   microcopy = "Free. Unsubscribe anytime. We never sell your email.",
+  submitLabel,
+  privacy,
+  placement,
+  showBookLink = true,
+  sectionId = "join-free",
+  className = "py-10 border-t border-gray-200",
 }: Props) {
   return (
-    <section id="join-free" className="py-10 border-t border-gray-200" aria-label="Join free">
+    <section id={sectionId} className={className} aria-label="Join free">
       <div className="container max-w-xl mx-auto">
         <JoinFree
           mode="newsletter"
@@ -39,10 +51,13 @@ export default function NewsletterSubscribe({
           country={country}
           headline={headline}
           microcopy={microcopy}
+          submitLabel={submitLabel}
+          privacy={privacy}
+          placement={placement}
           enabled={enabled}
           locale={locale}
           sourcePath={sourcePath}
-          showBookLink
+          showBookLink={showBookLink}
           bookLinkLabel="Get the book on Kindle →"
         />
       </div>
