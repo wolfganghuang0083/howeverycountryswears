@@ -58,6 +58,19 @@ export function untranslatedCanonicalFor(pathname: string): string | null {
   return pair.enPath === "/" ? SITE : SITE + pair.enPath;
 }
 
+/**
+ * English pages whose static HTML is canonical to itself (#167: 11 region, 5 rankings, /about).
+ * Returns the absolute self URL, or null. Other English pages keep the shell canonical (homepage).
+ */
+export function englishSelfCanonicalFor(pathname: string): string | null {
+  const path = stripTrailing(pathname.split("?")[0].split("#")[0] || "/");
+  if (path === "/about" || path === "/rankings") return SITE + path;
+  if (/^\/rankings\/(most-dangerous|funniest|most-creative|nuclear-options)$/.test(path)) return SITE + path;
+  const m = path.match(/^\/region\/([a-z0-9-]+)$/);
+  if (m && getPartBySlug(m[1])) return SITE + path;
+  return null;
+}
+
 export default function LocaleHeadTags() {
   const [location] = useLocation();
   // useLayoutEffect: runs before CountryPage's passive effect snapshots the canonical, so an
@@ -76,6 +89,11 @@ export default function LocaleHeadTags() {
       // English country pages: CountryPage sets and restores its own canonical afterwards.
       const enCountry = /^\/country\/[a-z0-9-]+$/.test(path);
       if (!enCountry && canonical) canonical.setAttribute("href", SITE);
+      // English country page entered from a region / rankings / about page: reset to the shell
+      // default before CountryPage snapshots the canonical, so leaving it restores the homepage.
+      if (enCountry && canonical && englishSelfCanonicalFor((canonical.getAttribute("href") || "").replace(SITE, "") || "/")) {
+        canonical.setAttribute("href", SITE);
+      }
       if (zhApplied || untranslatedApplied) {
         if (enCountry && canonical) canonical.setAttribute("href", SITE);
         if (og) og.setAttribute("content", SITE);
@@ -126,5 +144,35 @@ export default function LocaleHeadTags() {
     zhApplied = true;
     untranslatedApplied = false;
   }, [location]);
+
+  // English region / rankings / about pages keep their self canonical (#167). useLayoutEffect runs
+  // after child passive cleanups, and the observer re-applies if a lazily loaded page's cleanup
+  // restores an older canonical later.
+  const fixEnglishCanonical = () => {
+    const path = stripTrailing(location.split("?")[0] || "/");
+    const canonical = document.head.querySelector("link[rel=canonical]");
+    if (!canonical) return;
+    const self = englishSelfCanonicalFor(path);
+    if (self) {
+      if (canonical.getAttribute("href") !== self) canonical.setAttribute("href", self);
+      return;
+    }
+    // Leftover self URL on another English, non-country, non-phrase page (incl. blog after SPA navigation) -> homepage.
+    if (/^\/(es|zh-tw)(\/|$)/.test(path) || /^\/(country|phrase)\//.test(path)) return;
+    const cur = canonical.getAttribute("href") || "";
+    if (englishSelfCanonicalFor(cur.replace(SITE, "") || "/")) canonical.setAttribute("href", SITE);
+  };
+  useLayoutEffect(() => {
+    fixEnglishCanonical();
+  }, [location]);
+  useEffect(() => {
+    const canonical = document.head.querySelector("link[rel=canonical]");
+    if (!canonical) return;
+    const mo = new MutationObserver(() => fixEnglishCanonical());
+    mo.observe(canonical, { attributes: true, attributeFilter: ["href"] });
+    fixEnglishCanonical();
+    return () => mo.disconnect();
+  }, [location]);
   return null;
 }
+
