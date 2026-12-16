@@ -588,6 +588,18 @@ function tocHtml(post) {
   return `<nav aria-label="${escapeHtml(label)}"><h2>${escapeHtml(label)}</h2><ol>${items}</ol></nav>`;
 }
 
+// Country display names from the site's country data (client/src/data/countries.json).
+const COUNTRY_NAME_BY_SLUG = new Map(
+  JSON.parse(
+    fs.readFileSync(path.join(__dirname, "..", "client", "src", "data", "countries.json"), "utf8"),
+  ).countries.map((c) => [c.slug, c.name]),
+);
+
+/** Display name for a country slug; falls back to title case for legacy slugs (e.g. korea). */
+function countryDisplayName(id) {
+  return COUNTRY_NAME_BY_SLUG.get(String(id)) || titleCaseCountry(id);
+}
+
 function titleCaseCountry(id) {
   if (!id) return "";
   return String(id)
@@ -722,7 +734,7 @@ function ctaHtml(post, allPosts) {
   const countryLinks = countries
     .map(
       (id) =>
-        `<li><a href="/country/${escapeHtml(id)}">${escapeHtml(id)}</a></li>`,
+        `<li><a href="/country/${escapeHtml(id)}">${escapeHtml(countryDisplayName(id))}</a></li>`,
     )
     .join("");
   const methodLink = method

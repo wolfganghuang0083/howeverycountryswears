@@ -52,6 +52,12 @@ export default function CountryPage() {
   const firstCardRef = useRef<HTMLDivElement | null>(null);
   const [showStickyJoin, setShowStickyJoin] = useState(false);
   const [showSignup, setShowSignup] = useState(false);
+  // Which country-page entry opened the signup modal (GA4 cta_id).
+  const [signupCtaId, setSignupCtaId] = useState("country_sticky");
+  const openSignup = (ctaId: string) => {
+    setSignupCtaId(ctaId);
+    setShowSignup(true);
+  };
 
   useEffect(() => {
     if (isZhTw || audioReady) {
@@ -461,13 +467,37 @@ export default function CountryPage() {
                               ? "免費註冊即可評分片語，並看看其他人怎麼評。"
                               : "Sign up free to rate phrases and see how others rated them."}
                           </p>
-                          <a
-                            href={getLoginUrl(localePath(`/country/${country.slug}`))}
-                            className="inline-flex items-center gap-2 text-[#FF1493] font-bold text-sm hover:underline no-underline"
-                          >
-                            <LogIn size={14} />
-                            {isZhTw ? "免費註冊 →" : "Sign Up Free →"}
-                          </a>
+                          {isZhTw ? (
+                            <a
+                              href={getLoginUrl(localePath(`/country/${country.slug}`))}
+                              className="inline-flex items-center gap-2 text-[#FF1493] font-bold text-sm hover:underline no-underline"
+                            >
+                              <LogIn size={14} />
+                              免費註冊 →
+                            </a>
+                          ) : (
+                            <button
+                              type="button"
+                              onClick={() => openSignup("country_mid_signup")}
+                              data-cta-id="country_mid_signup"
+                              className="inline-flex items-center gap-2 text-[#FF1493] font-bold text-sm hover:underline"
+                            >
+                              <LogIn size={14} />
+                              Sign Up Free →
+                            </button>
+                          )}
+                          {!isZhTw && (
+                            <p className="mt-3 mb-0 text-sm">
+                              <a
+                                href={`/go/book?surface=country&cta_id=country_mid_book&country=${country.slug}`}
+                                onClick={() => trackPurchaseClick("country_mid_book", country.slug)}
+                                className="text-[#1a1a1a] font-semibold underline hover:text-[#FF1493]"
+                                data-cta-id="country_mid_book"
+                              >
+                                Want all 100 countries? Get the book on Kindle →
+                              </a>
+                            </p>
+                          )}
                         </>
                       ) : (
                         <>
@@ -656,6 +686,39 @@ export default function CountryPage() {
         <div className="container text-center">
           {!isAuthenticated ? (
             <>
+              {!isZhTw ? (
+                <>
+                  {/* Logged-out EN: book (primary) + signup in place (secondary) */}
+                  <p className="text-gray-400 text-sm mb-2">Prefer the full guide?</p>
+                  <p className="text-white font-display text-2xl md:text-3xl mb-2">
+                    Get the book on <span className="text-[#FFE500]">Kindle</span>
+                  </p>
+                  <p className="text-gray-400 text-sm mb-6">
+                    1,000+ phrases in the full book · pronunciation links · deeper cultural context
+                  </p>
+                  <div className="flex flex-col sm:flex-row gap-3 justify-center items-stretch sm:items-center">
+                    <a
+                      href={`/go/book?surface=country&cta_id=country_page_footer&country=${country.slug}`}
+                      onClick={() => trackPurchaseClick("country_page_footer", country.slug)}
+                      data-cta-id="country_page_footer"
+                      className="inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-[#FFE500] text-[#1a1a1a] px-6 py-3 rounded-lg font-bold border-2 border-white shadow-[3px_3px_0px_white] hover:shadow-[1px_1px_0px_white] hover:translate-x-[2px] hover:translate-y-[2px] transition-all no-underline"
+                    >
+                      <BookOpen size={18} />
+                      Get the book on Kindle
+                    </a>
+                    <button
+                      type="button"
+                      onClick={() => openSignup("country_bottom_signup")}
+                      data-cta-id="country_bottom_signup"
+                      className="inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-transparent text-[#FF1493] px-6 py-3 rounded-lg font-bold border-2 border-[#FF1493] hover:bg-[#FF1493] hover:text-white transition-all"
+                    >
+                      <LogIn size={18} />
+                      Sign Up Free
+                    </button>
+                  </div>
+                </>
+              ) : (
+            <>
               <p className="text-gray-400 text-sm mb-2">
                 {isZhTw ? "免費註冊即可評分片語" : "Sign up free to rate phrases"}
               </p>
@@ -678,6 +741,8 @@ export default function CountryPage() {
                 <LogIn size={18} />
                 {isZhTw ? "免費註冊" : "Sign Up Free"}
               </a>
+            </>
+              )}
             </>
           ) : (
             <>
@@ -714,13 +779,23 @@ export default function CountryPage() {
             <p className="text-sm font-bold text-[#1a1a1a] m-0 text-center sm:text-left">
               Rate phrases and track what you've heard — free account
             </p>
-            <button
-              type="button"
-              onClick={() => setShowSignup(true)}
-              className="inline-flex items-center gap-2 bg-[#1a1a1a] text-white px-5 py-2.5 rounded-lg font-bold border-2 border-white shadow-[3px_3px_0_white] hover:shadow-[1px_1px_0_white] hover:translate-x-[2px] hover:translate-y-[2px] transition-all"
-            >
-              Sign up free
-            </button>
+            <div className="flex items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={() => openSignup("country_sticky")}
+                className="inline-flex items-center gap-2 bg-[#1a1a1a] text-white px-5 py-2.5 rounded-lg font-bold border-2 border-white shadow-[3px_3px_0_white] hover:shadow-[1px_1px_0_white] hover:translate-x-[2px] hover:translate-y-[2px] transition-all"
+              >
+                Sign up free
+              </button>
+              <a
+                href={`/go/book?surface=country&cta_id=country_sticky_book&country=${country.slug}`}
+                onClick={() => trackPurchaseClick("country_sticky_book", country.slug)}
+                data-cta-id="country_sticky_book"
+                className="text-sm font-bold text-[#1a1a1a] underline whitespace-nowrap"
+              >
+                Get the book
+              </a>
+            </div>
           </div>
         </div>
       ) : null}
@@ -728,7 +803,7 @@ export default function CountryPage() {
         open={showSignup}
         onOpenChange={setShowSignup}
         surface="country"
-        ctaId="country_sticky"
+        ctaId={signupCtaId}
         country={country.slug}
         enabled={!isZhTw}
         locale={locale}

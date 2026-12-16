@@ -10,6 +10,8 @@ type Props = {
   ctaId?: string;
   headline?: ReactNode;
   microcopy?: string;
+  /** Section id; defaults to "join-free" (footer "Join free" anchor target). */
+  sectionId?: string;
 };
 
 /**
@@ -28,9 +30,10 @@ export default function NewsletterSubscribe({
     </>
   ),
   microcopy = "Free. Unsubscribe anytime. We never sell your email.",
+  sectionId = "join-free",
 }: Props) {
   return (
-    <section id="join-free" className="py-10 border-t border-gray-200" aria-label="Join free">
+    <section id={sectionId} className="py-10 border-t border-gray-200" aria-label="Join free">
       <div className="container max-w-xl mx-auto">
         <JoinFree
           mode="newsletter"
