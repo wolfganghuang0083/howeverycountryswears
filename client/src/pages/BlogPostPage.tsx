@@ -24,7 +24,7 @@ import NotFound from "@/pages/NotFound";
 import BlogPhraseEmbeds from "@/components/BlogPhraseEmbeds";
 import BlogSpecimenTag from "@/components/BlogSpecimenTag";
 import type { Locale } from "@/lib/i18n";
-import { trackBlogRead, trackPurchaseClick } from "@/lib/analytics";
+import { trackBlogRead, trackPurchaseClick, trackBlogBodyBookClick } from "@/lib/analytics";
 
 const SITE = "https://howeverycountryswears.com";
 
@@ -438,6 +438,25 @@ export default function BlogPostPage() {
           <BlogToc toc={toc} locale={post.lang || locale} />
 
           <div
+            onClick={(e) => {
+              // Inline Amazon links in the article body (dangerouslySetInnerHTML) — delegated tracking.
+              const a = (e.target as HTMLElement | null)?.closest?.("a");
+              if (!a) return;
+              const href = a.getAttribute("href") || "";
+              let host = "";
+              try {
+                host = new URL(href, window.location.origin).hostname.toLowerCase();
+              } catch {
+                return;
+              }
+              if (/(^|\.)amazon\.[a-z.]+$/.test(host) || /(^|\.)amzn\.(to|eu)$/.test(host)) {
+                trackBlogBodyBookClick({
+                  content_id: post.slug,
+                  country: post.countries?.[0],
+                  link_url: href,
+                });
+              }
+            }}
             className="blog-prose prose-hecs space-y-4 text-[#333] leading-relaxed
               [&_h1]:font-display [&_h1]:text-3xl [&_h1]:text-[#1a1a1a] [&_h1]:mt-8
               [&_h2]:font-display [&_h2]:text-2xl [&_h2]:text-[#1a1a1a] [&_h2]:mt-8 [&_h2]:mb-3

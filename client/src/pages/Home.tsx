@@ -235,6 +235,20 @@ function HomeContent({ isAuthenticated, memberTier, userRole }: { isAuthenticate
         </div>
       </section>
 
+      {/* ===== JOIN FREE (mid) — after the pink audience strip; bottom block kept (EN) ===== */}
+      {!isZhTw ? (
+        <NewsletterSubscribe
+          sourcePath={localePath("/")}
+          locale={locale}
+          enabled={!isZhTw}
+          surface="home"
+          ctaId="home_mid_join_free"
+          sectionId="join-free-mid"
+          headline={<>Get <em>Swear Word of the Week</em> emails: a phrase plus a cultural note.</>}
+          microcopy="Free. Unsubscribe anytime. We never sell your email."
+        />
+      ) : null}
+
       {/* ===== CURIOSITY BULLETS — What makes this book different ===== */}
       <section className="py-14 md:py-20 bg-white">
         <div className="container max-w-4xl mx-auto">

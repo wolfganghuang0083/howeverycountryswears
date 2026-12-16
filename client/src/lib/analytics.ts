@@ -165,6 +165,8 @@ export function trackPurchaseClick(
 
   trackEvent("purchase_click", {
     context,
+    // GA4 registers cta_id (not context) as a custom dimension; keep context for backward compat.
+    cta_id: context,
     country,
     ...extra,
   });
@@ -617,5 +619,21 @@ export function trackWelcomeEmailQueued(params: {
     variant: params.variant,
     surface: params.surface,
     cta_id: params.cta_id,
+  });
+}
+
+/**
+ * Blog body inline Amazon link click — book_cta_click only (cta_id=blog_body_book).
+ * Does not fire purchase_click, so the key event keeps its existing definition.
+ */
+export function trackBlogBodyBookClick(params: { content_id?: string; country?: string; link_url?: string }) {
+  trackEvent("book_cta_click", {
+    cta_id: "blog_body_book",
+    context: "blog_body_book",
+    destination: "amazon",
+    page_type: "blog",
+    content_id: params.content_id,
+    country: params.country,
+    link_url: params.link_url,
   });
 }
