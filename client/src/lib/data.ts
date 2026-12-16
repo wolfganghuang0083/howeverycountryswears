@@ -1,6 +1,7 @@
 import countriesData from "@/data/countries.json";
 import countriesDataZhTw from "@/data/countries-zh-tw.json";
 import type { Locale } from "./i18n";
+import { normalizeLocaleData } from "./localeDataNormalize.mjs";
 
 export interface Card {
   number: number;
@@ -55,7 +56,8 @@ export interface SiteData {
 }
 
 const data = countriesData as SiteData;
-const dataZhTw = countriesDataZhTw as SiteData;
+// zh-tw JSON has 5 countries in a different field layout; normalize to the English schema.
+const dataZhTw = normalizeLocaleData(countriesDataZhTw as SiteData);
 
 // Locale-aware data map
 const localeDataMap: Record<string, SiteData> = {
@@ -112,6 +114,7 @@ export function getAdjacentCountries(slug: string, locale: Locale = "en"): { pre
 }
 
 export function getRiskColor(risk: string): string {
+  risk = risk || "";
   if (risk.includes("Extreme") || risk.includes("極端") || risk.includes("🔴")) return "#DC2626";
   if (risk.includes("Severe") || risk.includes("⚠️⚠️⚠️")) return "#EF4444";
   if (risk.includes("High") || risk.includes("高度") || risk.includes("🟠")) return "#F97316";
@@ -121,6 +124,7 @@ export function getRiskColor(risk: string): string {
 }
 
 export function getRiskLevel(risk: string): string {
+  risk = risk || "";
   if (risk.includes("Extreme") || risk.includes("極端") || risk.includes("🔴")) return "extreme";
   if (risk.includes("Severe") || risk.includes("⚠️⚠️⚠️")) return "severe";
   if (risk.includes("High") || risk.includes("高度") || risk.includes("🟠")) return "high";
@@ -130,12 +134,14 @@ export function getRiskLevel(risk: string): string {
 }
 
 export function getToneColor(tone: string): string {
+  tone = tone || "";
   if (tone.includes("🔴")) return "#EF4444";
   if (tone.includes("🟡")) return "#F59E0B";
   return "#22C55E";
 }
 
 export function getToneLabel(tone: string): string {
+  tone = tone || "";
   if (tone.includes("🔴")) return "High";
   if (tone.includes("🟡")) return "Medium";
   return "Low";
