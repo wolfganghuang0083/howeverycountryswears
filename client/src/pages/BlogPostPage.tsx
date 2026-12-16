@@ -16,6 +16,7 @@ import {
   type BlogPost,
   type TocItem,
 } from "@/lib/blog";
+import { getCountryBySlug } from "@/lib/data";
 import { Link, useParams } from "wouter";
 import { ArrowLeft, BookOpen, Compass, List } from "lucide-react";
 import { useEffect, useMemo, useRef, type ReactNode } from "react";
@@ -142,7 +143,7 @@ function BlogCta({ post, localePath }: { post: BlogPost; localePath: (p: string)
                   href={localePath(`/country/${id}`)}
                   className="inline-block text-sm font-bold no-underline bg-[#FFE500] border-2 border-[#1a1a1a] rounded-full px-3 py-1 shadow-[2px_2px_0px_#1a1a1a] hover:bg-[#FFF0F5]"
                 >
-                  {id}
+                  {getCountryBySlug(id)?.name ?? id}
                 </Link>
               </li>
             ))}
