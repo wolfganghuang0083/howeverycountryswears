@@ -137,3 +137,30 @@ for (const c of en.countries) {
 }
 
 console.log("OK locale meta: zh-tw pages=" + written + " (phrases=" + phrases + "), en country hreflang=" + enCountry);
+
+// --- Untranslated locale pages: canonical -> the matching English page (option 2, Albedo 12/16) ---
+// /es/* pages other than the blog carry English content, as does /zh-tw/about. Their canonical and
+// og:url point at the English counterpart (e.g. /es/country/nepal -> /country/nepal, /es -> /).
+// /es/about and /zh-tw/about -> /about, as decided (note: /about itself is canonical to the homepage).
+// No hreflang is added, nothing is noindexed, /es/blog* and sitemap are not touched.
+function englishCanonicalHtml(shellHtml, enPath) {
+  const url = enPath === "/" ? SITE : SITE + enPath;
+  let html = shellHtml;
+  html = setOrInsert(html, /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i, '<link rel="canonical" href="' + url + '" />');
+  html = setOrInsert(html, /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/i, '<meta property="og:url" content="' + url + '" />');
+  return html;
+}
+
+let untranslated = 0;
+const addEn = (localePath, enPath) => {
+  writePage(localePath.replace(/^\//, ""), englishCanonicalHtml(shell, enPath));
+  untranslated++;
+};
+const enTargets = [["/", "/"], ["/about", "/about"], ["/community", "/community"], ["/get-the-book", "/get-the-book"], ["/rankings", "/rankings"]];
+for (const slug of Object.keys(RANKING_ZH)) enTargets.push(["/rankings/" + slug, "/rankings/" + slug]);
+for (const c of en.countries) enTargets.push(["/country/" + c.slug, "/country/" + c.slug]);
+for (const p of en.parts) enTargets.push(["/region/" + p.slug, "/region/" + p.slug]);
+for (const c of en.countries) for (const card of c.cards) enTargets.push(["/phrase/" + c.slug + "-" + card.number, "/phrase/" + c.slug + "-" + card.number]);
+for (const [rest, enPath] of enTargets) addEn(rest === "/" ? "/es" : "/es" + rest, enPath);
+addEn("/zh-tw/about", "/about");
+console.log("OK untranslated locale canonical -> English: " + untranslated + " pages");
