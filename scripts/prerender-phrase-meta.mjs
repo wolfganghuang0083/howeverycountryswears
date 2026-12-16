@@ -16,7 +16,9 @@
  * (locked countries) must keep working.
  * The build fails if a sitemap phrase URL does not resolve to a phrase in countries.json.
  *
- * Title/description format: client/src/lib/phraseMetaFormat.mjs (PROVISIONAL, pending KDP發行).
+ * Title/description: KDP發行 2026-12-16 per-page table (client/src/data/phrase-meta.json), format-spec
+ * fallback, and Albedo's no-phrase wording for the 4 masked banned-word pages — all in
+ * client/src/lib/phraseMetaFormat.mjs.
  *
  * Runs after prerender-country-meta.mjs and before og-images.mjs (which adds robots/og:image to
  * every dist/**\/index.html).
@@ -30,7 +32,7 @@ import { esc } from "./prerender-country-meta.mjs";
 
 // Mirror of client/src/lib/data.ts PREVIEW_COUNTRIES.
 const PREVIEW_COUNTRIES = ["egypt", "kenya", "mexico", "samoa"];
-import { getPhraseMeta, splitPhraseId, PHRASE_SITE as SITE } from "../client/src/lib/phraseMetaFormat.mjs";
+import { getPhraseMeta, splitPhraseId, MASKED_BANNED_WORD_PAGES, PHRASE_SITE as SITE } from "../client/src/lib/phraseMetaFormat.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -65,6 +67,7 @@ export function setPhraseHead(html, id, { title, description, url }) {
 }
 
 function phraseBody(country, card, id) {
+  const masked = MASKED_BANNED_WORD_PAGES.includes(id);
   const others = country.cards
     .filter((k) => k.number !== card.number)
     .map(
@@ -77,7 +80,7 @@ function phraseBody(country, card, id) {
   return (
     `<main class="phrase-ssg" data-phrase-ssg="${esc(id)}">` +
     `<nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/country/${esc(country.slug)}">${esc(country.name)}</a> / #${esc(card.number)}</nav>` +
-    `<h1>${esc(country.name)} — Phrase #${esc(card.number)}: ${esc(card.phrase)}</h1>` +
+    `<h1>${esc(country.name)} — Phrase #${esc(card.number)}${masked ? "" : ": " + esc(card.phrase)}</h1>` +
     (card.ipa ? `<p>Pronunciation (IPA): <span class="ipa">${esc(card.ipa)}</span></p>` : "") +
     (card.literal ? `<p>Literal meaning: “${esc(card.literal)}”</p>` : "") +
     (card.feels_like ? `<p>${esc(card.feels_like)}</p>` : "") +
@@ -88,7 +91,8 @@ function phraseBody(country, card, id) {
   );
 }
 
-function webPageLd(country, card, meta) {
+function webPageLd(country, card, meta, masked = false) {
+  const subject = masked ? meta.title : card.phrase;
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -96,14 +100,14 @@ function webPageLd(country, card, meta) {
     description: meta.description,
     url: meta.url,
     inLanguage: "en",
-    about: { "@type": "Thing", name: card.phrase },
+    about: { "@type": "Thing", name: subject },
     isPartOf: { "@type": "WebSite", name: "How Every Country Swears", url: SITE },
     breadcrumb: {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
         { "@type": "ListItem", position: 2, name: country.name, item: `${SITE}/country/${country.slug}` },
-        { "@type": "ListItem", position: 3, name: card.phrase, item: meta.url },
+        { "@type": "ListItem", position: 3, name: subject, item: meta.url },
       ],
     },
   };
@@ -143,7 +147,7 @@ function main() {
     if (!card) throw new Error(`[phrase-meta] sitemap phrase not found in countries.json: ${id}`);
     const meta = getPhraseMeta(country, card);
     let html = setPhraseHead(shell, id, meta);
-    const ld = `<script type="application/ld+json">\n${JSON.stringify(webPageLd(country, card, meta), null, 2).replace(/</g, "\\u003c")}\n</script>\n`;
+    const ld = `<script type="application/ld+json">\n${JSON.stringify(webPageLd(country, card, meta, MASKED_BANNED_WORD_PAGES.includes(id)), null, 2).replace(/</g, "\\u003c")}\n</script>\n`;
     html = html.replace(/<\/head>/i, `${ld}</head>`);
     html = html.replace(/<div id="root"><\/div>/, `<div id="root">${phraseBody(country, card, id)}</div>`);
     const dir = path.join(DIST, "phrase", id);

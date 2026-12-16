@@ -89,7 +89,7 @@ export default function PhrasePage() {
   useEffect(() => {
     window.scrollTo(0, 0);
     // English: same title/description/canonical as the prerendered HTML
-    // (scripts/prerender-phrase-meta.mjs), format in lib/phraseMetaFormat.mjs (PROVISIONAL, pending KDP發行).
+    // (scripts/prerender-phrase-meta.mjs), strings from KDP發行 2026-12-16 in lib/phraseMetaFormat.mjs.
     if (result && locale === "en") {
       const meta = getPhraseMeta(result.country, result.card);
       return applyHeadMeta({ title: meta.title, description: meta.description, canonical: meta.canonical });
