@@ -1,0 +1,2476 @@
+{
+ "_comment": "Per-page /phrase/* title + description, copied verbatim from KDP發行 2026-12-16_HECS_單字頁標題說明_620頁套用表.csv. Masked banned-word pages (ghana-5, estonia-6, latvia-6, south-korea-3) are intentionally omitted until Albedo decides; they use the neutral fallback in client/src/lib/phraseMetaFormat.mjs.",
+ "source": "KDP發行 2026-12-16",
+ "maskedPendingAlbedo": [
+  "ghana-5",
+  "estonia-6",
+  "latvia-6",
+  "south-korea-3"
+ ],
+ "pages": {
+  "united-kingdom-1": {
+   "title": "Bloody hell Meaning in British English",
+   "description": "Bloody hell in British English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-kingdom-2": {
+   "title": "Cunt Meaning in British English — Pronunciation & Risk",
+   "description": "What does Cunt mean in British English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "united-kingdom-3": {
+   "title": "Bellend Meaning in British English — Pronunciation & Risk",
+   "description": "What does Bellend mean in British English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "united-kingdom-4": {
+   "title": "Your mum Meaning in British English — Pronunciation & Risk",
+   "description": "Your mum in British English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-kingdom-5": {
+   "title": "Muppet Meaning in British English — Pronunciation & Risk",
+   "description": "What does Muppet mean in British English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "united-kingdom-6": {
+   "title": "Minger Meaning in British English — Pronunciation & Risk",
+   "description": "What does Minger mean in British English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "united-kingdom-7": {
+   "title": "Piss off Meaning in British English — Pronunciation & Risk",
+   "description": "Piss off in British English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-kingdom-8": {
+   "title": "For fuck's sake Meaning in British English",
+   "description": "For fuck's sake in British English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-kingdom-9": {
+   "title": "Wanker Meaning in British English — Pronunciation & Risk",
+   "description": "What does Wanker mean in British English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "united-kingdom-10": {
+   "title": "You absolute knob Meaning in British English",
+   "description": "You absolute knob in British English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "ireland-1": {
+   "title": "Feck Meaning in Irish English — Pronunciation & Risk",
+   "description": "What does Feck mean in Irish English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ireland-2": {
+   "title": "You fucking gobshite Meaning in Irish English",
+   "description": "You fucking gobshite in Irish English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "ireland-3": {
+   "title": "Amadán Meaning in Irish English — Pronunciation & Risk",
+   "description": "What does Amadán mean in Irish English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ireland-4": {
+   "title": "Your ma Meaning in Irish English — Pronunciation & Risk",
+   "description": "What does Your ma mean in Irish English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ireland-5": {
+   "title": "Eejit Meaning in Irish English — Pronunciation & Risk",
+   "description": "What does Eejit mean in Irish English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ireland-6": {
+   "title": "You've a head like a melted welly Meaning in Irish English",
+   "description": "You've a head like a melted welly in Irish English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "ireland-7": {
+   "title": "Away with ye Meaning in Irish English — Pronunciation & Risk",
+   "description": "Away with ye in Irish English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "ireland-8": {
+   "title": "Jaysus Meaning in Irish English — Pronunciation & Risk",
+   "description": "What does Jaysus mean in Irish English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ireland-9": {
+   "title": "Bollocks Meaning in Irish English — Pronunciation & Risk",
+   "description": "What does Bollocks mean in Irish English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ireland-10": {
+   "title": "Ah, yer man's a gas cunt Meaning in Irish English",
+   "description": "Ah, yer man's a gas cunt in Irish English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "scotland-1": {
+   "title": "Ya bawbag Meaning in Scottish — Pronunciation & Risk",
+   "description": "What does Ya bawbag mean in Scottish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "scotland-2": {
+   "title": "Ya fuckin' dobber Meaning in Scottish — Pronunciation & Risk",
+   "description": "Ya fuckin' dobber in Scottish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "scotland-3": {
+   "title": "Yer maw's got baws Meaning in Scottish",
+   "description": "Yer maw's got baws in Scottish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "scotland-4": {
+   "title": "Yer maw Meaning in Scottish — Pronunciation & Risk",
+   "description": "What does Yer maw mean in Scottish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "scotland-5": {
+   "title": "Numpty Meaning in Scottish — Pronunciation & Risk",
+   "description": "What does Numpty mean in Scottish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "scotland-6": {
+   "title": "Ye look like ye've been dug up Meaning in Scottish",
+   "description": "Ye look like ye've been dug up in Scottish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "scotland-7": {
+   "title": "Get tae fuck Meaning in Scottish — Pronunciation & Risk",
+   "description": "What does Get tae fuck mean in Scottish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "scotland-8": {
+   "title": "Fer fuck's sake Meaning in Scottish — Pronunciation & Risk",
+   "description": "Fer fuck's sake in Scottish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "scotland-9": {
+   "title": "Bawbag Meaning in Scottish — Pronunciation & Risk",
+   "description": "What does Bawbag mean in Scottish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "scotland-10": {
+   "title": "Awrite ya mad cunt Meaning in Scottish",
+   "description": "Awrite ya mad cunt in Scottish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-states-1": {
+   "title": "Fuck Meaning in American English — Pronunciation & Risk",
+   "description": "What does Fuck mean in American English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "united-states-2": {
+   "title": "Motherfucker Meaning in American English",
+   "description": "Motherfucker in American English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-states-3": {
+   "title": "Douchebag Meaning in American English — Pronunciation & Risk",
+   "description": "Douchebag in American English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-states-4": {
+   "title": "Yo mama Meaning in American English — Pronunciation & Risk",
+   "description": "Yo mama in American English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-states-5": {
+   "title": "Dumbass Meaning in American English — Pronunciation & Risk",
+   "description": "Dumbass in American English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-states-6": {
+   "title": "Fugly Meaning in American English — Pronunciation & Risk",
+   "description": "What does Fugly mean in American English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "united-states-7": {
+   "title": "Get the fuck out Meaning in American English",
+   "description": "Get the fuck out in American English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-states-8": {
+   "title": "God damn it Meaning in American English",
+   "description": "God damn it in American English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-states-9": {
+   "title": "Bless your heart Meaning in American English",
+   "description": "Bless your heart in American English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "united-states-10": {
+   "title": "What's up, asshole Meaning in American English",
+   "description": "What's up, asshole in American English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "canada-1": {
+   "title": "Tabarnak Meaning in Canadian — Pronunciation & Risk",
+   "description": "What does Tabarnak mean in Canadian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "canada-2": {
+   "title": "Câlice de crisse de tabarnak Meaning in Canadian",
+   "description": "Câlice de crisse de tabarnak in Canadian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "canada-3": {
+   "title": "Ostie Meaning in Canadian — Pronunciation & How Strong It Is",
+   "description": "What does Ostie mean in Canadian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "canada-4": {
+   "title": "Ta mère Meaning in Canadian — Pronunciation & Risk",
+   "description": "What does Ta mère mean in Canadian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "canada-5": {
+   "title": "Niaiseux Meaning in Canadian — Pronunciation & Risk",
+   "description": "What does Niaiseux mean in Canadian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "canada-6": {
+   "title": "Lette Meaning in Canadian — Pronunciation & How Strong It Is",
+   "description": "What does Lette mean in Canadian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "canada-7": {
+   "title": "Décâlice Meaning in Canadian — Pronunciation & Risk",
+   "description": "What does Décâlice mean in Canadian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "canada-8": {
+   "title": "Crisse Meaning in Canadian — Pronunciation & Risk",
+   "description": "What does Crisse mean in Canadian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "canada-9": {
+   "title": "Sacres Meaning in Canadian — Pronunciation & Risk",
+   "description": "What does Sacres mean in Canadian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "canada-10": {
+   "title": "Mon chum Meaning in Canadian — Pronunciation & Risk",
+   "description": "What does Mon chum mean in Canadian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "jamaica-1": {
+   "title": "Bumbaclot Meaning in Jamaican Patois — Pronunciation & Risk",
+   "description": "Bumbaclot in Jamaican Patois: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "jamaica-2": {
+   "title": "Bloodclot Meaning in Jamaican Patois — Pronunciation & Risk",
+   "description": "Bloodclot in Jamaican Patois: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "jamaica-3": {
+   "title": "Raasclot Meaning in Jamaican Patois — Pronunciation & Risk",
+   "description": "Raasclot in Jamaican Patois: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "jamaica-4": {
+   "title": "Yuh madda Meaning in Jamaican Patois — Pronunciation & Risk",
+   "description": "Yuh madda in Jamaican Patois: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "jamaica-5": {
+   "title": "Dunce Meaning in Jamaican Patois — Pronunciation & Risk",
+   "description": "What does Dunce mean in Jamaican Patois? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "jamaica-6": {
+   "title": "Ugly like Meaning in Jamaican Patois — Pronunciation & Risk",
+   "description": "Ugly like in Jamaican Patois: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "jamaica-7": {
+   "title": "Gwaan Meaning in Jamaican Patois — Pronunciation & Risk",
+   "description": "What does Gwaan mean in Jamaican Patois? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "jamaica-8": {
+   "title": "Lawd Meaning in Jamaican Patois — Pronunciation & Risk",
+   "description": "What does Lawd mean in Jamaican Patois? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "jamaica-9": {
+   "title": "The \"-clot\" system Meaning in Jamaican Patois",
+   "description": "The \"-clot\" system in Jamaican Patois: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "jamaica-10": {
+   "title": "Wah gwaan, bredren Meaning in Jamaican Patois",
+   "description": "Wah gwaan, bredren in Jamaican Patois: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "australia-1": {
+   "title": "Fuck me dead Meaning in Australian English",
+   "description": "Fuck me dead in Australian English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "australia-2": {
+   "title": "Dog cunt Meaning in Australian English",
+   "description": "Dog cunt in Australian English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "australia-3": {
+   "title": "Drongo Meaning in Australian English — Pronunciation & Risk",
+   "description": "Drongo in Australian English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "australia-4": {
+   "title": "Ya mum Meaning in Australian English — Pronunciation & Risk",
+   "description": "Ya mum in Australian English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "australia-5": {
+   "title": "Dipstick Meaning in Australian English",
+   "description": "Dipstick in Australian English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "australia-6": {
+   "title": "Ugly as a hat full of arseholes Meaning in Australian",
+   "description": "Ugly as a hat full of arseholes in Australian English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "australia-7": {
+   "title": "Piss off Meaning in Australian English",
+   "description": "Piss off in Australian English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "australia-8": {
+   "title": "Strewth Meaning in Australian English — Pronunciation & Risk",
+   "description": "Strewth in Australian English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "australia-9": {
+   "title": "Cunt Meaning in Australian English — Pronunciation & Risk",
+   "description": "What does Cunt mean in Australian English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "australia-10": {
+   "title": "G'day ya sick cunt Meaning in Australian English",
+   "description": "G'day ya sick cunt in Australian English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "new-zealand-1": {
+   "title": "Bugger Meaning in New Zealand English — Pronunciation & Risk",
+   "description": "Bugger in New Zealand English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "new-zealand-2": {
+   "title": "Fucking egg Meaning in New Zealand English",
+   "description": "Fucking egg in New Zealand English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "new-zealand-3": {
+   "title": "Egg Meaning in New Zealand English — Pronunciation & Risk",
+   "description": "What does Egg mean in New Zealand English? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "new-zealand-4": {
+   "title": "Ya mum Meaning in New Zealand English — Pronunciation & Risk",
+   "description": "Ya mum in New Zealand English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "new-zealand-5": {
+   "title": "Dork Meaning in New Zealand English — Pronunciation & Risk",
+   "description": "Dork in New Zealand English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "new-zealand-6": {
+   "title": "Munter Meaning in New Zealand English — Pronunciation & Risk",
+   "description": "Munter in New Zealand English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "new-zealand-7": {
+   "title": "Get stuffed Meaning in New Zealand English",
+   "description": "Get stuffed in New Zealand English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "new-zealand-8": {
+   "title": "Sweet as Meaning in New Zealand English",
+   "description": "Sweet as in New Zealand English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "new-zealand-9": {
+   "title": "Kefe Meaning in New Zealand English — Pronunciation & Risk",
+   "description": "Kefe in New Zealand English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "new-zealand-10": {
+   "title": "Chur, bro Meaning in New Zealand English",
+   "description": "Chur, bro in New Zealand English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-1": {
+   "title": "Voetsek Meaning in South African English",
+   "description": "Voetsek in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-2": {
+   "title": "Jou ma se poes Meaning in South African English",
+   "description": "Jou ma se poes in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-3": {
+   "title": "Doos Meaning in South African English — Pronunciation & Risk",
+   "description": "Doos in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-4": {
+   "title": "Jou ma Meaning in South African English",
+   "description": "Jou ma in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-5": {
+   "title": "Dom Meaning in South African English — Pronunciation & Risk",
+   "description": "Dom in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-6": {
+   "title": "Lelik Meaning in South African English",
+   "description": "Lelik in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-7": {
+   "title": "Voertsek Meaning in South African English",
+   "description": "Voertsek in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-8": {
+   "title": "Jirre Meaning in South African English",
+   "description": "Jirre in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-9": {
+   "title": "Poes Meaning in South African English — Pronunciation & Risk",
+   "description": "Poes in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "south-africa-10": {
+   "title": "Bra Meaning in South African English — Pronunciation & Risk",
+   "description": "Bra in South African English: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "nigeria-1": {
+   "title": "Mumu Meaning in Nigerian — Pronunciation & How Strong It Is",
+   "description": "What does Mumu mean in Nigerian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nigeria-2": {
+   "title": "Your papa Meaning in Nigerian — Pronunciation & Risk",
+   "description": "What does Your papa mean in Nigerian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nigeria-3": {
+   "title": "Oloshi Meaning in Nigerian — Pronunciation & Risk",
+   "description": "What does Oloshi mean in Nigerian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nigeria-4": {
+   "title": "Your mama Meaning in Nigerian — Pronunciation & Risk",
+   "description": "What does Your mama mean in Nigerian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nigeria-5": {
+   "title": "Ode Meaning in Nigerian — Pronunciation & How Strong It Is",
+   "description": "What does Ode mean in Nigerian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nigeria-6": {
+   "title": "You ugly reach die Meaning in Nigerian",
+   "description": "You ugly reach die in Nigerian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "nigeria-7": {
+   "title": "Comot Meaning in Nigerian — Pronunciation & How Strong It Is",
+   "description": "What does Comot mean in Nigerian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nigeria-8": {
+   "title": "Chei Meaning in Nigerian — Pronunciation & How Strong It Is",
+   "description": "What does Chei mean in Nigerian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nigeria-9": {
+   "title": "Ashewo Meaning in Nigerian — Pronunciation & Risk",
+   "description": "What does Ashewo mean in Nigerian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nigeria-10": {
+   "title": "Guy man Meaning in Nigerian — Pronunciation & Risk",
+   "description": "What does Guy man mean in Nigerian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ghana-1": {
+   "title": "Kwasia Meaning in Ghanaian — Pronunciation & Risk",
+   "description": "What does Kwasia mean in Ghanaian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ghana-2": {
+   "title": "Wo maame Meaning in Ghanaian — Pronunciation & Risk",
+   "description": "What does Wo maame mean in Ghanaian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ghana-3": {
+   "title": "Gyimii Meaning in Ghanaian — Pronunciation & Risk",
+   "description": "What does Gyimii mean in Ghanaian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ghana-4": {
+   "title": "Wo maame twe Meaning in Ghanaian — Pronunciation & Risk",
+   "description": "What does Wo maame twe mean in Ghanaian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ghana-6": {
+   "title": "Wo ho yɛ tan Meaning in Ghanaian — Pronunciation & Risk",
+   "description": "What does Wo ho yɛ tan mean in Ghanaian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ghana-7": {
+   "title": "Firi ha Meaning in Ghanaian — Pronunciation & Risk",
+   "description": "What does Firi ha mean in Ghanaian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ghana-8": {
+   "title": "Herh Meaning in Ghanaian — Pronunciation & How Strong It Is",
+   "description": "What does Herh mean in Ghanaian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ghana-9": {
+   "title": "Aboa Meaning in Ghanaian — Pronunciation & How Strong It Is",
+   "description": "What does Aboa mean in Ghanaian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ghana-10": {
+   "title": "Chale Meaning in Ghanaian — Pronunciation & How Strong It Is",
+   "description": "What does Chale mean in Ghanaian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "papua-new-guinea-1": {
+   "title": "Bagarap Meaning in Tok Pisin — Pronunciation & Risk",
+   "description": "What does Bagarap mean in Tok Pisin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "papua-new-guinea-2": {
+   "title": "Mama bilong yu (#2) Meaning in Tok Pisin",
+   "description": "Mama bilong yu in Tok Pisin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "papua-new-guinea-3": {
+   "title": "Yu longlong Meaning in Tok Pisin — Pronunciation & Risk",
+   "description": "What does Yu longlong mean in Tok Pisin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "papua-new-guinea-4": {
+   "title": "Mama bilong yu (#4) Meaning in Tok Pisin",
+   "description": "Mama bilong yu in Tok Pisin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "papua-new-guinea-5": {
+   "title": "Stupid Meaning in Tok Pisin — Pronunciation & Risk",
+   "description": "What does Stupid mean in Tok Pisin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "papua-new-guinea-6": {
+   "title": "Yu nogut Meaning in Tok Pisin — Pronunciation & Risk",
+   "description": "What does Yu nogut mean in Tok Pisin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "papua-new-guinea-7": {
+   "title": "Go Meaning in Tok Pisin — Pronunciation & How Strong It Is",
+   "description": "What does Go mean in Tok Pisin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "papua-new-guinea-8": {
+   "title": "Sori tumas Meaning in Tok Pisin — Pronunciation & Risk",
+   "description": "What does Sori tumas mean in Tok Pisin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "papua-new-guinea-9": {
+   "title": "Sanguma Meaning in Tok Pisin — Pronunciation & Risk",
+   "description": "What does Sanguma mean in Tok Pisin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "papua-new-guinea-10": {
+   "title": "Wantok Meaning in Tok Pisin — Pronunciation & Risk",
+   "description": "What does Wantok mean in Tok Pisin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-1": {
+   "title": "Isa Meaning in Fijian — Pronunciation & How Strong It Is",
+   "description": "What does Isa mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-2": {
+   "title": "Tinamu (#2) Meaning in Fijian — Pronunciation & Risk",
+   "description": "What does Tinamu mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-3": {
+   "title": "Lialia Meaning in Fijian — Pronunciation & How Strong It Is",
+   "description": "What does Lialia mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-4": {
+   "title": "Tinamu (#4) Meaning in Fijian — Pronunciation & Risk",
+   "description": "What does Tinamu mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-5": {
+   "title": "Valavala vuku Meaning in Fijian — Pronunciation & Risk",
+   "description": "What does Valavala vuku mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-6": {
+   "title": "Rerevaki Meaning in Fijian — Pronunciation & Risk",
+   "description": "What does Rerevaki mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-7": {
+   "title": "Lako tani Meaning in Fijian — Pronunciation & Risk",
+   "description": "What does Lako tani mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-8": {
+   "title": "Oi lei Meaning in Fijian — Pronunciation & How Strong It Is",
+   "description": "What does Oi lei mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-9": {
+   "title": "Vulagi Meaning in Fijian — Pronunciation & How Strong It Is",
+   "description": "What does Vulagi mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "fiji-10": {
+   "title": "Bula, bro Meaning in Fijian — Pronunciation & Risk",
+   "description": "What does Bula, bro mean in Fijian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "france-1": {
+   "title": "Putain Meaning in French — Pronunciation & How Strong It Is",
+   "description": "What does Putain mean in French? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "france-2": {
+   "title": "Nique ta mère Meaning in French — Pronunciation & Risk",
+   "description": "What does Nique ta mère mean in French? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "france-3": {
+   "title": "Va te faire foutre Meaning in French — Pronunciation & Risk",
+   "description": "Va te faire foutre in French: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "france-4": {
+   "title": "Fils de pute Meaning in French — Pronunciation & Risk",
+   "description": "What does Fils de pute mean in French? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "france-5": {
+   "title": "Abruti Meaning in French — Pronunciation & How Strong It Is",
+   "description": "What does Abruti mean in French? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "france-6": {
+   "title": "Thon Meaning in French — Pronunciation & How Strong It Is",
+   "description": "What does Thon mean in French? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "france-7": {
+   "title": "Casse-toi Meaning in French — Pronunciation & Risk",
+   "description": "What does Casse-toi mean in French? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "france-8": {
+   "title": "Merde Meaning in French — Pronunciation & How Strong It Is",
+   "description": "What does Merde mean in French? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "france-9": {
+   "title": "Sacré bleu Meaning in French — Pronunciation & Risk",
+   "description": "What does Sacré bleu mean in French? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "france-10": {
+   "title": "Connard Meaning in French — Pronunciation & How Strong It Is",
+   "description": "What does Connard mean in French? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "germany-1": {
+   "title": "Scheiße Meaning in German — Pronunciation & How Strong It Is",
+   "description": "What does Scheiße mean in German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "germany-2": {
+   "title": "Hurensohn Meaning in German — Pronunciation & Risk",
+   "description": "What does Hurensohn mean in German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "germany-3": {
+   "title": "Backpfeifengesicht Meaning in German — Pronunciation & Risk",
+   "description": "Backpfeifengesicht in German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "germany-4": {
+   "title": "Deine Mutter Meaning in German — Pronunciation & Risk",
+   "description": "What does Deine Mutter mean in German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "germany-5": {
+   "title": "Vollidiot Meaning in German — Pronunciation & Risk",
+   "description": "What does Vollidiot mean in German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "germany-6": {
+   "title": "Hässlich wie die Nacht Meaning in German",
+   "description": "Hässlich wie die Nacht in German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "germany-7": {
+   "title": "Verpiss dich Meaning in German — Pronunciation & Risk",
+   "description": "What does Verpiss dich mean in German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "germany-8": {
+   "title": "Verdammt Meaning in German — Pronunciation & Risk",
+   "description": "What does Verdammt mean in German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "germany-9": {
+   "title": "Korinthenkacker Meaning in German — Pronunciation & Risk",
+   "description": "What does Korinthenkacker mean in German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "germany-10": {
+   "title": "Du Arsch Meaning in German — Pronunciation & Risk",
+   "description": "What does Du Arsch mean in German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "italy-1": {
+   "title": "Cazzo Meaning in Italian — Pronunciation & How Strong It Is",
+   "description": "What does Cazzo mean in Italian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "italy-2": {
+   "title": "Porco Dio Meaning in Italian — Pronunciation & Risk",
+   "description": "What does Porco Dio mean in Italian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "italy-3": {
+   "title": "Madonna puttana Meaning in Italian — Pronunciation & Risk",
+   "description": "What does Madonna puttana mean in Italian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "italy-4": {
+   "title": "Figlio di puttana Meaning in Italian — Pronunciation & Risk",
+   "description": "Figlio di puttana in Italian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "italy-5": {
+   "title": "Coglione Meaning in Italian — Pronunciation & Risk",
+   "description": "What does Coglione mean in Italian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "italy-6": {
+   "title": "Cesso Meaning in Italian — Pronunciation & How Strong It Is",
+   "description": "What does Cesso mean in Italian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "italy-7": {
+   "title": "Vaffanculo Meaning in Italian — Pronunciation & Risk",
+   "description": "What does Vaffanculo mean in Italian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "italy-8": {
+   "title": "Porca miseria Meaning in Italian — Pronunciation & Risk",
+   "description": "What does Porca miseria mean in Italian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "italy-9": {
+   "title": "Stronzo (#9) Meaning in Italian — Pronunciation & Risk",
+   "description": "What does Stronzo mean in Italian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "italy-10": {
+   "title": "Stronzo (affectionate) Meaning in Italian",
+   "description": "What does Stronzo mean in Italian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "spain-1": {
+   "title": "Joder Meaning in Spanish — Pronunciation & How Strong It Is",
+   "description": "What does Joder mean in Spanish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "spain-2": {
+   "title": "Me cago en Dios Meaning in Spanish — Pronunciation & Risk",
+   "description": "What does Me cago en Dios mean in Spanish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "spain-3": {
+   "title": "Me cago en la leche Meaning in Spanish",
+   "description": "Me cago en la leche in Spanish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "spain-4": {
+   "title": "Hijo de puta Meaning in Spanish — Pronunciation & Risk",
+   "description": "What does Hijo de puta mean in Spanish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "spain-5": {
+   "title": "Gilipollas Meaning in Spanish — Pronunciation & Risk",
+   "description": "What does Gilipollas mean in Spanish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "spain-6": {
+   "title": "Feo/a de cojones Meaning in Spanish — Pronunciation & Risk",
+   "description": "Feo/a de cojones in Spanish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "spain-7": {
+   "title": "Vete a la mierda Meaning in Spanish — Pronunciation & Risk",
+   "description": "Vete a la mierda in Spanish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "spain-8": {
+   "title": "Hostia Meaning in Spanish — Pronunciation & How Strong It Is",
+   "description": "What does Hostia mean in Spanish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "spain-9": {
+   "title": "Coño Meaning in Spanish — Pronunciation & How Strong It Is",
+   "description": "What does Coño mean in Spanish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "spain-10": {
+   "title": "Cabrón Meaning in Spanish — Pronunciation & How Strong It Is",
+   "description": "What does Cabrón mean in Spanish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "poland-1": {
+   "title": "Kurwa (#1) Meaning in Polish — Pronunciation & Risk",
+   "description": "What does Kurwa mean in Polish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "poland-2": {
+   "title": "Kurwa mać Meaning in Polish — Pronunciation & Risk",
+   "description": "What does Kurwa mać mean in Polish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "poland-3": {
+   "title": "Jebany w dupę koń Meaning in Polish — Pronunciation & Risk",
+   "description": "Jebany w dupę koń in Polish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "poland-4": {
+   "title": "Twoja stara Meaning in Polish — Pronunciation & Risk",
+   "description": "What does Twoja stara mean in Polish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "poland-5": {
+   "title": "Debil Meaning in Polish — Pronunciation & How Strong It Is",
+   "description": "What does Debil mean in Polish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "poland-6": {
+   "title": "Brzydal Meaning in Polish — Pronunciation & How Strong It Is",
+   "description": "What does Brzydal mean in Polish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "poland-7": {
+   "title": "Spierdalaj Meaning in Polish — Pronunciation & Risk",
+   "description": "What does Spierdalaj mean in Polish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "poland-8": {
+   "title": "Cholera Meaning in Polish — Pronunciation & How Strong It Is",
+   "description": "What does Cholera mean in Polish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "poland-9": {
+   "title": "Pierdolić Meaning in Polish — Pronunciation & Risk",
+   "description": "What does Pierdolić mean in Polish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "poland-10": {
+   "title": "Kurwa (as punctuation) Meaning in Polish",
+   "description": "What does Kurwa mean in Polish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-1": {
+   "title": "Blyad' Meaning in Russian — Pronunciation & How Strong It Is",
+   "description": "What does Blyad' (Блядь) mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-2": {
+   "title": "Yob tvoyu mat' Meaning in Russian — Pronunciation & Risk",
+   "description": "What does Yob tvoyu mat' mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-3": {
+   "title": "Idi na khuy Meaning in Russian — Pronunciation & Risk",
+   "description": "What does Idi na khuy mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-4": {
+   "title": "Suka Meaning in Russian — Pronunciation & How Strong It Is",
+   "description": "What does Suka (Сука) mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-5": {
+   "title": "Debil Meaning in Russian — Pronunciation & How Strong It Is",
+   "description": "What does Debil (Дебил) mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-6": {
+   "title": "Strashny Meaning in Russian — Pronunciation & Risk",
+   "description": "What does Strashny mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-7": {
+   "title": "Poshyol na khuy Meaning in Russian — Pronunciation & Risk",
+   "description": "What does Poshyol na khuy mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-8": {
+   "title": "Yopt Meaning in Russian — Pronunciation & How Strong It Is",
+   "description": "What does Yopt (Ёпт) mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-9": {
+   "title": "Khuy Meaning in Russian — Pronunciation & How Strong It Is",
+   "description": "What does Khuy (Хуй) mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "russia-10": {
+   "title": "Pizdets Meaning in Russian — Pronunciation & Risk",
+   "description": "What does Pizdets mean in Russian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-1": {
+   "title": "Godverdomme Meaning in Dutch — Pronunciation & Risk",
+   "description": "What does Godverdomme mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-2": {
+   "title": "Kankerlijer Meaning in Dutch — Pronunciation & Risk",
+   "description": "What does Kankerlijer mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-3": {
+   "title": "Tering Meaning in Dutch — Pronunciation & How Strong It Is",
+   "description": "What does Tering mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-4": {
+   "title": "Je moeder Meaning in Dutch — Pronunciation & Risk",
+   "description": "What does Je moeder mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-5": {
+   "title": "Sukkel Meaning in Dutch — Pronunciation & How Strong It Is",
+   "description": "What does Sukkel mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-6": {
+   "title": "Lelijk Meaning in Dutch — Pronunciation & How Strong It Is",
+   "description": "What does Lelijk mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-7": {
+   "title": "Oprotten Meaning in Dutch — Pronunciation & How Strong It Is",
+   "description": "What does Oprotten mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-8": {
+   "title": "Kut Meaning in Dutch — Pronunciation & How Strong It Is",
+   "description": "What does Kut mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-9": {
+   "title": "Tyfuslijer Meaning in Dutch — Pronunciation & Risk",
+   "description": "What does Tyfuslijer mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "netherlands-10": {
+   "title": "Eikel Meaning in Dutch — Pronunciation & How Strong It Is",
+   "description": "What does Eikel mean in Dutch? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sweden-1": {
+   "title": "Fan Meaning in Swedish — Pronunciation & How Strong It Is",
+   "description": "What does Fan mean in Swedish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sweden-2": {
+   "title": "Jävla fitta Meaning in Swedish — Pronunciation & Risk",
+   "description": "What does Jävla fitta mean in Swedish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sweden-3": {
+   "title": "Dra åt helvete Meaning in Swedish — Pronunciation & Risk",
+   "description": "What does Dra åt helvete mean in Swedish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sweden-4": {
+   "title": "Din mammas fitta Meaning in Swedish — Pronunciation & Risk",
+   "description": "Din mammas fitta in Swedish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "sweden-5": {
+   "title": "Idiot Meaning in Swedish — Pronunciation & How Strong It Is",
+   "description": "What does Idiot mean in Swedish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sweden-6": {
+   "title": "Ful Meaning in Swedish — Pronunciation & How Strong It Is",
+   "description": "What does Ful mean in Swedish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sweden-7": {
+   "title": "Dra åt skogen Meaning in Swedish — Pronunciation & Risk",
+   "description": "What does Dra åt skogen mean in Swedish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sweden-8": {
+   "title": "Helvete Meaning in Swedish — Pronunciation & Risk",
+   "description": "What does Helvete mean in Swedish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sweden-9": {
+   "title": "Skit Meaning in Swedish — Pronunciation & How Strong It Is",
+   "description": "What does Skit mean in Swedish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sweden-10": {
+   "title": "Jävlar Meaning in Swedish — Pronunciation & How Strong It Is",
+   "description": "What does Jävlar mean in Swedish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "finland-1": {
+   "title": "Vittu Meaning in Finnish — Pronunciation & How Strong It Is",
+   "description": "What does Vittu mean in Finnish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "finland-2": {
+   "title": "Haista vittu Meaning in Finnish — Pronunciation & Risk",
+   "description": "What does Haista vittu mean in Finnish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "finland-3": {
+   "title": "Perkele (#3) Meaning in Finnish — Pronunciation & Risk",
+   "description": "What does Perkele mean in Finnish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "finland-4": {
+   "title": "Äitis on huora Meaning in Finnish — Pronunciation & Risk",
+   "description": "What does Äitis on huora mean in Finnish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "finland-5": {
+   "title": "Idiootti Meaning in Finnish — Pronunciation & Risk",
+   "description": "What does Idiootti mean in Finnish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "finland-6": {
+   "title": "Ruma Meaning in Finnish — Pronunciation & How Strong It Is",
+   "description": "What does Ruma mean in Finnish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "finland-7": {
+   "title": "Painu helvettiin Meaning in Finnish — Pronunciation & Risk",
+   "description": "Painu helvettiin in Finnish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "finland-8": {
+   "title": "Saatana Meaning in Finnish — Pronunciation & Risk",
+   "description": "What does Saatana mean in Finnish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "finland-9": {
+   "title": "Vittujen kevät ja kyrpien takatalvi Meaning in Finnish",
+   "description": "Vittujen kevät ja kyrpien takatalvi in Finnish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "finland-10": {
+   "title": "Perkele (admiring) Meaning in Finnish — Pronunciation & Risk",
+   "description": "What does Perkele mean in Finnish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-1": {
+   "title": "For fanden Meaning in Danish — Pronunciation & Risk",
+   "description": "What does For fanden mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-2": {
+   "title": "Kælling Meaning in Danish — Pronunciation & How Strong It Is",
+   "description": "What does Kælling mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-3": {
+   "title": "Kraftedeme Meaning in Danish — Pronunciation & Risk",
+   "description": "What does Kraftedeme mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-4": {
+   "title": "Din mor Meaning in Danish — Pronunciation & How Strong It Is",
+   "description": "What does Din mor mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-5": {
+   "title": "Idiot Meaning in Danish — Pronunciation & How Strong It Is",
+   "description": "What does Idiot mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-6": {
+   "title": "Grim Meaning in Danish — Pronunciation & How Strong It Is",
+   "description": "What does Grim mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-7": {
+   "title": "Skrid Meaning in Danish — Pronunciation & How Strong It Is",
+   "description": "What does Skrid mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-8": {
+   "title": "Satans Meaning in Danish — Pronunciation & How Strong It Is",
+   "description": "What does Satans mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-9": {
+   "title": "Rend mig i røven Meaning in Danish — Pronunciation & Risk",
+   "description": "What does Rend mig i røven mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "denmark-10": {
+   "title": "Dit svin Meaning in Danish — Pronunciation & Risk",
+   "description": "What does Dit svin mean in Danish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "iceland-1": {
+   "title": "Fjandinn Meaning in Icelandic — Pronunciation & Risk",
+   "description": "What does Fjandinn mean in Icelandic? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "iceland-2": {
+   "title": "Helvítis fokking fokk Meaning in Icelandic",
+   "description": "Helvítis fokking fokk in Icelandic: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "iceland-3": {
+   "title": "Andskotinn Meaning in Icelandic — Pronunciation & Risk",
+   "description": "What does Andskotinn mean in Icelandic? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "iceland-4": {
+   "title": "Móðurfokker Meaning in Icelandic — Pronunciation & Risk",
+   "description": "What does Móðurfokker mean in Icelandic? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "iceland-5": {
+   "title": "Hálfviti Meaning in Icelandic — Pronunciation & Risk",
+   "description": "What does Hálfviti mean in Icelandic? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "iceland-6": {
+   "title": "Ljótur Meaning in Icelandic — Pronunciation & Risk",
+   "description": "What does Ljótur mean in Icelandic? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "iceland-7": {
+   "title": "Farðu til fjandans Meaning in Icelandic",
+   "description": "Farðu til fjandans in Icelandic: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "iceland-8": {
+   "title": "Djöfull Meaning in Icelandic — Pronunciation & Risk",
+   "description": "What does Djöfull mean in Icelandic? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "iceland-9": {
+   "title": "Skíthæll Meaning in Icelandic — Pronunciation & Risk",
+   "description": "What does Skíthæll mean in Icelandic? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "iceland-10": {
+   "title": "Ég meina fokk Meaning in Icelandic — Pronunciation & Risk",
+   "description": "What does Ég meina fokk mean in Icelandic? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "norway-1": {
+   "title": "Faen Meaning in Norwegian — Pronunciation & How Strong It Is",
+   "description": "What does Faen mean in Norwegian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "norway-2": {
+   "title": "Jævla hore Meaning in Norwegian — Pronunciation & Risk",
+   "description": "What does Jævla hore mean in Norwegian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "norway-3": {
+   "title": "Ræva mi Meaning in Norwegian — Pronunciation & Risk",
+   "description": "What does Ræva mi mean in Norwegian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "norway-4": {
+   "title": "Mordi Meaning in Norwegian — Pronunciation & Risk",
+   "description": "What does Mordi mean in Norwegian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "norway-5": {
+   "title": "Dust Meaning in Norwegian — Pronunciation & How Strong It Is",
+   "description": "What does Dust mean in Norwegian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "norway-6": {
+   "title": "Stygg Meaning in Norwegian — Pronunciation & Risk",
+   "description": "What does Stygg mean in Norwegian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "norway-7": {
+   "title": "Dra til helvete Meaning in Norwegian — Pronunciation & Risk",
+   "description": "Dra til helvete in Norwegian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "norway-8": {
+   "title": "Helvete Meaning in Norwegian — Pronunciation & Risk",
+   "description": "What does Helvete mean in Norwegian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "norway-9": {
+   "title": "Hestkuk Meaning in Norwegian — Pronunciation & Risk",
+   "description": "What does Hestkuk mean in Norwegian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "norway-10": {
+   "title": "Jansen Meaning in Norwegian — Pronunciation & Risk",
+   "description": "What does Jansen mean in Norwegian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-1": {
+   "title": "Godverdomme Meaning in Belgium — Pronunciation & Risk",
+   "description": "What does Godverdomme mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-2": {
+   "title": "Kankerlijer Meaning in Belgium — Pronunciation & Risk",
+   "description": "What does Kankerlijer mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-3": {
+   "title": "Nondeju Meaning in Belgium — Pronunciation & Risk",
+   "description": "What does Nondeju mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-4": {
+   "title": "Uw moeder Meaning in Belgium — Pronunciation & Risk",
+   "description": "What does Uw moeder mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-5": {
+   "title": "Stommerik Meaning in Belgium — Pronunciation & Risk",
+   "description": "What does Stommerik mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-6": {
+   "title": "Lelijk Meaning in Belgium — Pronunciation & How Strong It Is",
+   "description": "What does Lelijk mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-7": {
+   "title": "Opkrassen Meaning in Belgium — Pronunciation & Risk",
+   "description": "What does Opkrassen mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-8": {
+   "title": "Amai Meaning in Belgium — Pronunciation & How Strong It Is",
+   "description": "What does Amai mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-9": {
+   "title": "Dikke ansen Meaning in Belgium — Pronunciation & Risk",
+   "description": "What does Dikke ansen mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "belgium-10": {
+   "title": "Manneke Meaning in Belgium — Pronunciation & Risk",
+   "description": "What does Manneke mean in Belgium? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "portugal-1": {
+   "title": "Caralho Meaning in Portuguese — Pronunciation & Risk",
+   "description": "What does Caralho mean in Portuguese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "portugal-2": {
+   "title": "Foda-se a tua mãe Meaning in Portuguese",
+   "description": "Foda-se a tua mãe in Portuguese: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "portugal-3": {
+   "title": "Vai pentear macacos Meaning in Portuguese",
+   "description": "Vai pentear macacos in Portuguese: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "portugal-4": {
+   "title": "Filho da puta Meaning in Portuguese — Pronunciation & Risk",
+   "description": "Filho da puta in Portuguese: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "portugal-5": {
+   "title": "Burro Meaning in Portuguese — Pronunciation & Risk",
+   "description": "What does Burro mean in Portuguese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "portugal-6": {
+   "title": "Canhão Meaning in Portuguese — Pronunciation & Risk",
+   "description": "What does Canhão mean in Portuguese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "portugal-7": {
+   "title": "Vai-te foder Meaning in Portuguese — Pronunciation & Risk",
+   "description": "What does Vai-te foder mean in Portuguese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "portugal-8": {
+   "title": "Foda-se Meaning in Portuguese — Pronunciation & Risk",
+   "description": "What does Foda-se mean in Portuguese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "portugal-9": {
+   "title": "Corno Meaning in Portuguese — Pronunciation & Risk",
+   "description": "What does Corno mean in Portuguese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "portugal-10": {
+   "title": "Cabrão Meaning in Portuguese — Pronunciation & Risk",
+   "description": "What does Cabrão mean in Portuguese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "greece-1": {
+   "title": "Gamóto Meaning in Greek — Pronunciation & How Strong It Is",
+   "description": "What does Gamóto (Γαμώτο) mean in Greek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "greece-2": {
+   "title": "Gamó ti mána sou Meaning in Greek — Pronunciation & Risk",
+   "description": "What does Gamó ti mána sou mean in Greek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "greece-3": {
+   "title": "Skatá sta mútra sou Meaning in Greek — Pronunciation & Risk",
+   "description": "Skatá sta mútra sou in Greek: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "greece-4": {
+   "title": "Pústi gie Meaning in Greek — Pronunciation & Risk",
+   "description": "What does Pústi gie mean in Greek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "greece-5": {
+   "title": "Vláka Meaning in Greek — Pronunciation & How Strong It Is",
+   "description": "What does Vláka (Βλάκα) mean in Greek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "greece-6": {
+   "title": "Muúro Meaning in Greek — Pronunciation & How Strong It Is",
+   "description": "What does Muúro (Μούτρο) mean in Greek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "greece-7": {
+   "title": "Ánte hásou Meaning in Greek — Pronunciation & Risk",
+   "description": "What does Ánte hásou mean in Greek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "greece-8": {
+   "title": "Po po Meaning in Greek — Pronunciation & How Strong It Is",
+   "description": "What does Po po (Πω πω) mean in Greek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "greece-9": {
+   "title": "Múntza Meaning in Greek — Pronunciation & How Strong It Is",
+   "description": "What does Múntza (Μούντζα) mean in Greek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "greece-10": {
+   "title": "Maláka Meaning in Greek — Pronunciation & How Strong It Is",
+   "description": "What does Maláka (Μαλάκα) mean in Greek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-1": {
+   "title": "Siktir Meaning in Turkish — Pronunciation & How Strong It Is",
+   "description": "What does Siktir mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-2": {
+   "title": "Ananı sikeyim Meaning in Turkish — Pronunciation & Risk",
+   "description": "What does Ananı sikeyim mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-3": {
+   "title": "Hıyar Meaning in Turkish — Pronunciation & How Strong It Is",
+   "description": "What does Hıyar mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-4": {
+   "title": "Orospu çocuğu Meaning in Turkish — Pronunciation & Risk",
+   "description": "What does Orospu çocuğu mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-5": {
+   "title": "Salak Meaning in Turkish — Pronunciation & How Strong It Is",
+   "description": "What does Salak mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-6": {
+   "title": "Çirkin Meaning in Turkish — Pronunciation & How Strong It Is",
+   "description": "What does Çirkin mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-7": {
+   "title": "Defol Meaning in Turkish — Pronunciation & How Strong It Is",
+   "description": "What does Defol mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-8": {
+   "title": "Hay Allah Meaning in Turkish — Pronunciation & Risk",
+   "description": "What does Hay Allah mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-9": {
+   "title": "İt Meaning in Turkish — Pronunciation & How Strong It Is",
+   "description": "What does İt mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "turkey-10": {
+   "title": "Lan Meaning in Turkish — Pronunciation & How Strong It Is",
+   "description": "What does Lan mean in Turkish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ukraine-1": {
+   "title": "Blyad' Meaning in Ukrainian — Pronunciation & Risk",
+   "description": "What does Blyad' mean in Ukrainian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ukraine-2": {
+   "title": "Yibaty v sraku Meaning in Ukrainian — Pronunciation & Risk",
+   "description": "Yibaty v sraku in Ukrainian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "ukraine-3": {
+   "title": "Shchob tobi kachka na holovu sila Meaning in Ukrainian",
+   "description": "Shchob tobi kachka na holovu sila in Ukrainian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "ukraine-4": {
+   "title": "Yob tvoyu mat' Meaning in Ukrainian — Pronunciation & Risk",
+   "description": "Yob tvoyu mat' in Ukrainian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "ukraine-5": {
+   "title": "Duren' Meaning in Ukrainian — Pronunciation & Risk",
+   "description": "What does Duren' mean in Ukrainian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ukraine-6": {
+   "title": "Potvora Meaning in Ukrainian — Pronunciation & Risk",
+   "description": "What does Potvora mean in Ukrainian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ukraine-7": {
+   "title": "Pishov na khuy Meaning in Ukrainian — Pronunciation & Risk",
+   "description": "Pishov na khuy in Ukrainian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "ukraine-8": {
+   "title": "Kurva Meaning in Ukrainian — Pronunciation & Risk",
+   "description": "What does Kurva (Курва) mean in Ukrainian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ukraine-9": {
+   "title": "Rusnya Meaning in Ukrainian — Pronunciation & Risk",
+   "description": "What does Rusnya mean in Ukrainian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "ukraine-10": {
+   "title": "Khlopche Meaning in Ukrainian — Pronunciation & Risk",
+   "description": "What does Khlopche mean in Ukrainian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-1": {
+   "title": "Kurva Meaning in Czech — Pronunciation & How Strong It Is",
+   "description": "What does Kurva mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-2": {
+   "title": "Jdi do píči Meaning in Czech — Pronunciation & Risk",
+   "description": "What does Jdi do píči mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-3": {
+   "title": "Ty vole (#3) Meaning in Czech — Pronunciation & Risk",
+   "description": "What does Ty vole mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-4": {
+   "title": "Do píči tvý mámy Meaning in Czech — Pronunciation & Risk",
+   "description": "What does Do píči tvý mámy mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-5": {
+   "title": "Blbec Meaning in Czech — Pronunciation & How Strong It Is",
+   "description": "What does Blbec mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-6": {
+   "title": "Šereda Meaning in Czech — Pronunciation & How Strong It Is",
+   "description": "What does Šereda mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-7": {
+   "title": "Vypadni Meaning in Czech — Pronunciation & How Strong It Is",
+   "description": "What does Vypadni mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-8": {
+   "title": "Sakra Meaning in Czech — Pronunciation & How Strong It Is",
+   "description": "What does Sakra mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-9": {
+   "title": "Ty vole (as comma) Meaning in Czech — Pronunciation & Risk",
+   "description": "What does Ty vole mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "czech-republic-10": {
+   "title": "Ty krávo Meaning in Czech — Pronunciation & How Strong It Is",
+   "description": "What does Ty krávo mean in Czech? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "hungary-1": {
+   "title": "Basszameg Meaning in Hungarian — Pronunciation & Risk",
+   "description": "What does Basszameg mean in Hungarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "hungary-2": {
+   "title": "Az anyád picsája Meaning in Hungarian — Pronunciation & Risk",
+   "description": "Az anyád picsája in Hungarian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "hungary-3": {
+   "title": "A kurva lófaszát Meaning in Hungarian — Pronunciation & Risk",
+   "description": "A kurva lófaszát in Hungarian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "hungary-4": {
+   "title": "Az anyád Meaning in Hungarian — Pronunciation & Risk",
+   "description": "What does Az anyád mean in Hungarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "hungary-5": {
+   "title": "Hülye Meaning in Hungarian — Pronunciation & Risk",
+   "description": "What does Hülye mean in Hungarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "hungary-6": {
+   "title": "Csúnya Meaning in Hungarian — Pronunciation & Risk",
+   "description": "What does Csúnya mean in Hungarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "hungary-7": {
+   "title": "Tűnj el Meaning in Hungarian — Pronunciation & Risk",
+   "description": "What does Tűnj el mean in Hungarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "hungary-8": {
+   "title": "A francba Meaning in Hungarian — Pronunciation & Risk",
+   "description": "What does A francba mean in Hungarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "hungary-9": {
+   "title": "Kurva Meaning in Hungarian — Pronunciation & Risk",
+   "description": "What does Kurva mean in Hungarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "hungary-10": {
+   "title": "Bazmeg Meaning in Hungarian — Pronunciation & Risk",
+   "description": "What does Bazmeg mean in Hungarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "serbia-1": {
+   "title": "Jebote Meaning in Serbian — Pronunciation & How Strong It Is",
+   "description": "What does Jebote mean in Serbian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "serbia-2": {
+   "title": "Jebem ti mater Meaning in Serbian — Pronunciation & Risk",
+   "description": "What does Jebem ti mater mean in Serbian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "serbia-3": {
+   "title": "Jebem ti sunce Meaning in Serbian — Pronunciation & Risk",
+   "description": "What does Jebem ti sunce mean in Serbian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "serbia-4": {
+   "title": "Majku ti jebem Meaning in Serbian — Pronunciation & Risk",
+   "description": "What does Majku ti jebem mean in Serbian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "serbia-5": {
+   "title": "Glupane Meaning in Serbian — Pronunciation & Risk",
+   "description": "What does Glupane mean in Serbian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "serbia-6": {
+   "title": "Ružan ko đavo Meaning in Serbian — Pronunciation & Risk",
+   "description": "What does Ružan ko đavo mean in Serbian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "serbia-7": {
+   "title": "Odjebi Meaning in Serbian — Pronunciation & How Strong It Is",
+   "description": "What does Odjebi mean in Serbian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "serbia-8": {
+   "title": "Jebi ga Meaning in Serbian — Pronunciation & Risk",
+   "description": "What does Jebi ga mean in Serbian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "serbia-9": {
+   "title": "Pička ti materina Meaning in Serbian — Pronunciation & Risk",
+   "description": "Pička ti materina in Serbian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "serbia-10": {
+   "title": "Ma jebem ti sunce Meaning in Serbian — Pronunciation & Risk",
+   "description": "Ma jebem ti sunce in Serbian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "croatia-1": {
+   "title": "Jebemu mater Meaning in Croatian — Pronunciation & Risk",
+   "description": "What does Jebemu mater mean in Croatian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "croatia-2": {
+   "title": "Jebem ti Boga Meaning in Croatian — Pronunciation & Risk",
+   "description": "What does Jebem ti Boga mean in Croatian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "croatia-3": {
+   "title": "Jebo te Bog Meaning in Croatian — Pronunciation & Risk",
+   "description": "What does Jebo te Bog mean in Croatian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "croatia-4": {
+   "title": "Jebem ti oca Meaning in Croatian — Pronunciation & Risk",
+   "description": "What does Jebem ti oca mean in Croatian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "croatia-5": {
+   "title": "Budala Meaning in Croatian — Pronunciation & Risk",
+   "description": "What does Budala mean in Croatian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "croatia-6": {
+   "title": "Gad Meaning in Croatian — Pronunciation & How Strong It Is",
+   "description": "What does Gad mean in Croatian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "croatia-7": {
+   "title": "Gubi se Meaning in Croatian — Pronunciation & Risk",
+   "description": "What does Gubi se mean in Croatian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "croatia-8": {
+   "title": "Kvragu Meaning in Croatian — Pronunciation & Risk",
+   "description": "What does Kvragu mean in Croatian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "croatia-9": {
+   "title": "Pizda ti materina Meaning in Croatian — Pronunciation & Risk",
+   "description": "Pizda ti materina in Croatian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "croatia-10": {
+   "title": "Jebiga Meaning in Croatian — Pronunciation & Risk",
+   "description": "What does Jebiga mean in Croatian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bulgaria-1": {
+   "title": "Mamka mu Meaning in Bulgarian — Pronunciation & Risk",
+   "description": "What does Mamka mu mean in Bulgarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bulgaria-2": {
+   "title": "Da ti eba maykata Meaning in Bulgarian",
+   "description": "Da ti eba maykata in Bulgarian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "bulgaria-3": {
+   "title": "Shibanyak Meaning in Bulgarian — Pronunciation & Risk",
+   "description": "What does Shibanyak mean in Bulgarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bulgaria-4": {
+   "title": "Mayka ti Meaning in Bulgarian — Pronunciation & Risk",
+   "description": "What does Mayka ti mean in Bulgarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bulgaria-5": {
+   "title": "Tapak Meaning in Bulgarian — Pronunciation & Risk",
+   "description": "What does Tapak (Тъпак) mean in Bulgarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bulgaria-6": {
+   "title": "Грозен като жабче Meaning in Bulgarian",
+   "description": "Грозен като жабче in Bulgarian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "bulgaria-7": {
+   "title": "Razkaray se Meaning in Bulgarian — Pronunciation & Risk",
+   "description": "What does Razkaray se mean in Bulgarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bulgaria-8": {
+   "title": "Po dyavolite Meaning in Bulgarian — Pronunciation & Risk",
+   "description": "What does Po dyavolite mean in Bulgarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bulgaria-9": {
+   "title": "Kur Meaning in Bulgarian — Pronunciation & How Strong It Is",
+   "description": "What does Kur (Кур) mean in Bulgarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bulgaria-10": {
+   "title": "Ey, tapako Meaning in Bulgarian — Pronunciation & Risk",
+   "description": "What does Ey, tapako mean in Bulgarian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "austria-1": {
+   "title": "Scheiße Meaning in Austrian German — Pronunciation & Risk",
+   "description": "What does Scheiße mean in Austrian German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "austria-2": {
+   "title": "Geh in Oasch Meaning in Austrian German",
+   "description": "Geh in Oasch in Austrian German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "austria-3": {
+   "title": "Wappler Meaning in Austrian German — Pronunciation & Risk",
+   "description": "What does Wappler mean in Austrian German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "austria-4": {
+   "title": "Dei Mama Meaning in Austrian German — Pronunciation & Risk",
+   "description": "Dei Mama in Austrian German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "austria-5": {
+   "title": "Trottel Meaning in Austrian German — Pronunciation & Risk",
+   "description": "What does Trottel mean in Austrian German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "austria-6": {
+   "title": "Fetzenschädel Meaning in Austrian German",
+   "description": "Fetzenschädel in Austrian German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "austria-7": {
+   "title": "Hau di üba d'Häusa Meaning in Austrian German",
+   "description": "Hau di üba d'Häusa in Austrian German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "austria-8": {
+   "title": "Kruzifix Meaning in Austrian German — Pronunciation & Risk",
+   "description": "Kruzifix in Austrian German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "austria-9": {
+   "title": "Oida Meaning in Austrian German — Pronunciation & Risk",
+   "description": "What does Oida mean in Austrian German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "austria-10": {
+   "title": "Du Depp Meaning in Austrian German — Pronunciation & Risk",
+   "description": "What does Du Depp mean in Austrian German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "switzerland-1": {
+   "title": "Gopferdammi Meaning in Swiss German — Pronunciation & Risk",
+   "description": "Gopferdammi in Swiss German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "switzerland-2": {
+   "title": "Huere Siech Meaning in Swiss German — Pronunciation & Risk",
+   "description": "Huere Siech in Swiss German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "switzerland-3": {
+   "title": "Löli Meaning in Swiss German — Pronunciation & Risk",
+   "description": "What does Löli mean in Swiss German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "switzerland-4": {
+   "title": "Dini Mueter Meaning in Swiss German — Pronunciation & Risk",
+   "description": "Dini Mueter in Swiss German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "switzerland-5": {
+   "title": "Tubel Meaning in Swiss German — Pronunciation & Risk",
+   "description": "What does Tubel mean in Swiss German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "switzerland-6": {
+   "title": "Du gsesch us wie nes verunglückts Fondue Meaning in Swiss",
+   "description": "Du gsesch us wie nes verunglückts Fondue in Swiss German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "switzerland-7": {
+   "title": "Hau ab Meaning in Swiss German — Pronunciation & Risk",
+   "description": "What does Hau ab mean in Swiss German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "switzerland-8": {
+   "title": "Gopfridstutz Meaning in Swiss German — Pronunciation & Risk",
+   "description": "Gopfridstutz in Swiss German: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "switzerland-9": {
+   "title": "Cheib Meaning in Swiss German — Pronunciation & Risk",
+   "description": "What does Cheib mean in Swiss German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "switzerland-10": {
+   "title": "Sieche Meaning in Swiss German — Pronunciation & Risk",
+   "description": "What does Sieche mean in Swiss German? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "estonia-1": {
+   "title": "Kurat Meaning in Estonian — Pronunciation & How Strong It Is",
+   "description": "What does Kurat mean in Estonian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "estonia-2": {
+   "title": "Mine vittu Meaning in Estonian — Pronunciation & Risk",
+   "description": "What does Mine vittu mean in Estonian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "estonia-3": {
+   "title": "Sitapea Meaning in Estonian — Pronunciation & Risk",
+   "description": "What does Sitapea mean in Estonian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "estonia-4": {
+   "title": "Su ema Meaning in Estonian — Pronunciation & Risk",
+   "description": "What does Su ema mean in Estonian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "estonia-5": {
+   "title": "Loll Meaning in Estonian — Pronunciation & How Strong It Is",
+   "description": "What does Loll mean in Estonian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "estonia-7": {
+   "title": "Keera näpuga Meaning in Estonian — Pronunciation & Risk",
+   "description": "What does Keera näpuga mean in Estonian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "estonia-8": {
+   "title": "Pagan Meaning in Estonian — Pronunciation & How Strong It Is",
+   "description": "What does Pagan mean in Estonian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "estonia-9": {
+   "title": "Türa Meaning in Estonian — Pronunciation & How Strong It Is",
+   "description": "What does Türa mean in Estonian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "estonia-10": {
+   "title": "Sa oled hull Meaning in Estonian — Pronunciation & Risk",
+   "description": "What does Sa oled hull mean in Estonian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "latvia-1": {
+   "title": "Sūds Meaning in Latvian — Pronunciation & How Strong It Is",
+   "description": "What does Sūds mean in Latvian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "latvia-2": {
+   "title": "Ej dirst Meaning in Latvian — Pronunciation & Risk",
+   "description": "What does Ej dirst mean in Latvian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "latvia-3": {
+   "title": "Maitas gabals Meaning in Latvian — Pronunciation & Risk",
+   "description": "What does Maitas gabals mean in Latvian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "latvia-4": {
+   "title": "Tavu māti Meaning in Latvian — Pronunciation & Risk",
+   "description": "What does Tavu māti mean in Latvian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "latvia-5": {
+   "title": "Stulbenis Meaning in Latvian — Pronunciation & Risk",
+   "description": "What does Stulbenis mean in Latvian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "latvia-7": {
+   "title": "Ej prom Meaning in Latvian — Pronunciation & Risk",
+   "description": "What does Ej prom mean in Latvian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "latvia-8": {
+   "title": "Velns Meaning in Latvian — Pronunciation & How Strong It Is",
+   "description": "What does Velns mean in Latvian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "latvia-9": {
+   "title": "Pidars Meaning in Latvian — Pronunciation & How Strong It Is",
+   "description": "What does Pidars mean in Latvian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "latvia-10": {
+   "title": "Tu esi traks Meaning in Latvian — Pronunciation & Risk",
+   "description": "What does Tu esi traks mean in Latvian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "lithuania-1": {
+   "title": "Po velnių Meaning in Lithuanian — Pronunciation & Risk",
+   "description": "What does Po velnių mean in Lithuanian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "lithuania-2": {
+   "title": "Eik nahui Meaning in Lithuanian — Pronunciation & Risk",
+   "description": "What does Eik nahui mean in Lithuanian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "lithuania-3": {
+   "title": "Rupūžė Meaning in Lithuanian — Pronunciation & Risk",
+   "description": "What does Rupūžė mean in Lithuanian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "lithuania-4": {
+   "title": "Tavo mamą Meaning in Lithuanian — Pronunciation & Risk",
+   "description": "What does Tavo mamą mean in Lithuanian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "lithuania-5": {
+   "title": "Kvailys Meaning in Lithuanian — Pronunciation & Risk",
+   "description": "What does Kvailys mean in Lithuanian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "lithuania-6": {
+   "title": "Bjauri kaip velnias Meaning in Lithuanian",
+   "description": "Bjauri kaip velnias in Lithuanian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "lithuania-7": {
+   "title": "Dink iš čia Meaning in Lithuanian — Pronunciation & Risk",
+   "description": "What does Dink iš čia mean in Lithuanian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "lithuania-8": {
+   "title": "Velnias Meaning in Lithuanian — Pronunciation & Risk",
+   "description": "What does Velnias mean in Lithuanian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "lithuania-9": {
+   "title": "Šūdas Meaning in Lithuanian — Pronunciation & Risk",
+   "description": "What does Šūdas mean in Lithuanian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "lithuania-10": {
+   "title": "Tu durnas Meaning in Lithuanian — Pronunciation & Risk",
+   "description": "What does Tu durnas mean in Lithuanian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-1": {
+   "title": "Tā mā de Meaning in Chinese — Pronunciation & Risk",
+   "description": "What does Tā mā de (他妈的) mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-2": {
+   "title": "Cào nǐ mā Meaning in Chinese — Pronunciation & Risk",
+   "description": "What does Cào nǐ mā (操你妈) mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-3": {
+   "title": "Èr bǎi wǔ Meaning in Chinese — Pronunciation & Risk",
+   "description": "What does Èr bǎi wǔ (二百五) mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-4": {
+   "title": "Nǐ mā bī Meaning in Chinese — Pronunciation & Risk",
+   "description": "What does Nǐ mā bī (你妈逼) mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-5": {
+   "title": "Shǎ bī Meaning in Chinese — Pronunciation & How Strong It Is",
+   "description": "What does Shǎ bī (傻逼) mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-6": {
+   "title": "Chǒu bā guài Meaning in Chinese — Pronunciation & Risk",
+   "description": "What does Chǒu bā guài mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-7": {
+   "title": "Gǔn dàn Meaning in Chinese — Pronunciation & Risk",
+   "description": "What does Gǔn dàn (滚蛋) mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-8": {
+   "title": "Wǒ kào Meaning in Chinese — Pronunciation & How Strong It Is",
+   "description": "What does Wǒ kào (我靠) mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-9": {
+   "title": "Cǎo ní mǎ Meaning in Chinese — Pronunciation & Risk",
+   "description": "What does Cǎo ní mǎ (草泥马) mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "china-10": {
+   "title": "Wǒ cào Meaning in Chinese — Pronunciation & How Strong It Is",
+   "description": "What does Wǒ cào (我操) mean in Chinese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "taiwan-1": {
+   "title": "Kàn Meaning in Taiwanese Mandarin — Pronunciation & Risk",
+   "description": "What does Kàn mean in Taiwanese Mandarin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "taiwan-2": {
+   "title": "Kàn lín niâ Meaning in Taiwanese Mandarin",
+   "description": "Kàn lín niâ in Taiwanese Mandarin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "taiwan-3": {
+   "title": "Khàu-pè Meaning in Taiwanese Mandarin — Pronunciation & Risk",
+   "description": "Khàu-pè in Taiwanese Mandarin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "taiwan-4": {
+   "title": "Lín lāu-bú Meaning in Taiwanese Mandarin",
+   "description": "Lín lāu-bú in Taiwanese Mandarin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "taiwan-5": {
+   "title": "Pe̍h-ba̍k Meaning in Taiwanese Mandarin",
+   "description": "Pe̍h-ba̍k in Taiwanese Mandarin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "taiwan-6": {
+   "title": "Chǒu bā guài Meaning in Taiwanese Mandarin",
+   "description": "Chǒu bā guài in Taiwanese Mandarin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "taiwan-7": {
+   "title": "Khì-sí-lah Meaning in Taiwanese Mandarin",
+   "description": "Khì-sí-lah in Taiwanese Mandarin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "taiwan-8": {
+   "title": "Khào Meaning in Taiwanese Mandarin — Pronunciation & Risk",
+   "description": "What does Khào mean in Taiwanese Mandarin? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "taiwan-9": {
+   "title": "Ki-bái Meaning in Taiwanese Mandarin — Pronunciation & Risk",
+   "description": "Ki-bái in Taiwanese Mandarin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "taiwan-10": {
+   "title": "Khàu-pè ô~ Meaning in Taiwanese Mandarin",
+   "description": "Khàu-pè ô~ in Taiwanese Mandarin: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "japan-1": {
+   "title": "Kuso Meaning in Japanese — Pronunciation & How Strong It Is",
+   "description": "What does Kuso (クソ) mean in Japanese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "japan-2": {
+   "title": "Shine Meaning in Japanese — Pronunciation & How Strong It Is",
+   "description": "What does Shine (死ね) mean in Japanese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "japan-3": {
+   "title": "Kono tako Meaning in Japanese — Pronunciation & Risk",
+   "description": "What does Kono tako mean in Japanese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "japan-4": {
+   "title": "Omae no kaachan debeso Meaning in Japanese",
+   "description": "Omae no kaachan debeso in Japanese: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "japan-5": {
+   "title": "Baka Meaning in Japanese — Pronunciation & How Strong It Is",
+   "description": "What does Baka (バカ) mean in Japanese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "japan-6": {
+   "title": "Busu Meaning in Japanese — Pronunciation & How Strong It Is",
+   "description": "What does Busu (ブス) mean in Japanese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "japan-7": {
+   "title": "Usero Meaning in Japanese — Pronunciation & How Strong It Is",
+   "description": "What does Usero (うせろ) mean in Japanese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "japan-8": {
+   "title": "Chikushō Meaning in Japanese — Pronunciation & Risk",
+   "description": "What does Chikushō mean in Japanese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "japan-9": {
+   "title": "Kūki yomenai Meaning in Japanese — Pronunciation & Risk",
+   "description": "What does Kūki yomenai mean in Japanese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "japan-10": {
+   "title": "Kono yarō Meaning in Japanese — Pronunciation & Risk",
+   "description": "What does Kono yarō mean in Japanese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "south-korea-1": {
+   "title": "Ssibal Meaning in Korean — Pronunciation & How Strong It Is",
+   "description": "What does Ssibal (씨발) mean in Korean? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "south-korea-2": {
+   "title": "Neugeumma Meaning in Korean — Pronunciation & Risk",
+   "description": "What does Neugeumma (느금마) mean in Korean? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "south-korea-4": {
+   "title": "Ni aemi Meaning in Korean — Pronunciation & How Strong It Is",
+   "description": "What does Ni aemi (니 애미) mean in Korean? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "south-korea-5": {
+   "title": "Byeongsin Meaning in Korean — Pronunciation & Risk",
+   "description": "What does Byeongsin (병신) mean in Korean? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "south-korea-6": {
+   "title": "Motsaenggin Meaning in Korean — Pronunciation & Risk",
+   "description": "What does Motsaenggin mean in Korean? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "south-korea-7": {
+   "title": "Kkeojyeo Meaning in Korean — Pronunciation & Risk",
+   "description": "What does Kkeojyeo (꺼져) mean in Korean? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "south-korea-8": {
+   "title": "A ssi Meaning in Korean — Pronunciation & How Strong It Is",
+   "description": "What does A ssi (아 씨) mean in Korean? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "south-korea-9": {
+   "title": "Jinsang Meaning in Korean — Pronunciation & How Strong It Is",
+   "description": "What does Jinsang (진상) mean in Korean? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "south-korea-10": {
+   "title": "I ssibalnoma Meaning in Korean — Pronunciation & Risk",
+   "description": "What does I ssibalnoma mean in Korean? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-1": {
+   "title": "Đụ má Meaning in Vietnamese — Pronunciation & Risk",
+   "description": "What does Đụ má mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-2": {
+   "title": "Đụ má mày Meaning in Vietnamese — Pronunciation & Risk",
+   "description": "What does Đụ má mày mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-3": {
+   "title": "Đồ chó đẻ Meaning in Vietnamese — Pronunciation & Risk",
+   "description": "What does Đồ chó đẻ mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-4": {
+   "title": "Má mày Meaning in Vietnamese — Pronunciation & Risk",
+   "description": "What does Má mày mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-5": {
+   "title": "Đồ ngu Meaning in Vietnamese — Pronunciation & Risk",
+   "description": "What does Đồ ngu mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-6": {
+   "title": "Xấu như ma Meaning in Vietnamese — Pronunciation & Risk",
+   "description": "What does Xấu như ma mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-7": {
+   "title": "Cút đi Meaning in Vietnamese — Pronunciation & Risk",
+   "description": "What does Cút đi mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-8": {
+   "title": "Đéo Meaning in Vietnamese — Pronunciation & How Strong It Is",
+   "description": "What does Đéo mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-9": {
+   "title": "Đồ mất dạy Meaning in Vietnamese — Pronunciation & Risk",
+   "description": "What does Đồ mất dạy mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "vietnam-10": {
+   "title": "Vãi Meaning in Vietnamese — Pronunciation & How Strong It Is",
+   "description": "What does Vãi mean in Vietnamese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-1": {
+   "title": "Hîa Meaning in Thai — Pronunciation & How Strong It Is",
+   "description": "What does Hîa (เหี้ย) mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-2": {
+   "title": "Âi sàt Meaning in Thai — Pronunciation & How Strong It Is",
+   "description": "What does Âi sàt (ไอ้สัตว์) mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-3": {
+   "title": "Khwaai Meaning in Thai — Pronunciation & How Strong It Is",
+   "description": "What does Khwaai (ควาย) mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-4": {
+   "title": "Mâe mʉng Meaning in Thai — Pronunciation & How Strong It Is",
+   "description": "What does Mâe mʉng (แม่มึง) mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-5": {
+   "title": "Ngôo Meaning in Thai — Pronunciation & How Strong It Is",
+   "description": "What does Ngôo (โง่) mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-6": {
+   "title": "Nâa glìat Meaning in Thai — Pronunciation & How Strong It Is",
+   "description": "What does Nâa glìat mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-7": {
+   "title": "Bpai hâi pón Meaning in Thai — Pronunciation & Risk",
+   "description": "What does Bpai hâi pón mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-8": {
+   "title": "Chíp hǎai Meaning in Thai — Pronunciation & How Strong It Is",
+   "description": "What does Chíp hǎai (ชิบหาย) mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-9": {
+   "title": "อี (Ee) + noun Meaning in Thai — Pronunciation & Risk",
+   "description": "What does อี (Ee) + noun mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "thailand-10": {
+   "title": "Âi bâa Meaning in Thai — Pronunciation & How Strong It Is",
+   "description": "What does Âi bâa (ไอ้บ้า) mean in Thai? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-1": {
+   "title": "Anjing Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Anjing mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-2": {
+   "title": "Ngentot lu Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Ngentot lu mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-3": {
+   "title": "Kampungan Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Kampungan mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-4": {
+   "title": "Emak lu Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Emak lu mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-5": {
+   "title": "Goblok Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Goblok mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-6": {
+   "title": "Jelek banget Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Jelek banget mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-7": {
+   "title": "Minggat lu Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Minggat lu mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-8": {
+   "title": "Bangsat Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Bangsat mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-9": {
+   "title": "Babi Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Babi mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "indonesia-10": {
+   "title": "Gila lu Meaning in Indonesian — Pronunciation & Risk",
+   "description": "What does Gila lu mean in Indonesian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-1": {
+   "title": "Bodoh Meaning in Malaysian — Pronunciation & Risk",
+   "description": "What does Bodoh mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-2": {
+   "title": "Pukimak kau Meaning in Malaysian — Pronunciation & Risk",
+   "description": "What does Pukimak kau mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-3": {
+   "title": "Lancau Meaning in Malaysian — Pronunciation & Risk",
+   "description": "What does Lancau mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-4": {
+   "title": "Mak kau Meaning in Malaysian — Pronunciation & Risk",
+   "description": "What does Mak kau mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-5": {
+   "title": "Bangang Meaning in Malaysian — Pronunciation & Risk",
+   "description": "What does Bangang mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-6": {
+   "title": "Hodoh Meaning in Malaysian — Pronunciation & Risk",
+   "description": "What does Hodoh mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-7": {
+   "title": "Berambus Meaning in Malaysian — Pronunciation & Risk",
+   "description": "What does Berambus mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-8": {
+   "title": "Sial Meaning in Malaysian — Pronunciation & How Strong It Is",
+   "description": "What does Sial mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-9": {
+   "title": "Cibai Meaning in Malaysian — Pronunciation & Risk",
+   "description": "What does Cibai mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "malaysia-10": {
+   "title": "Gila babi Meaning in Malaysian — Pronunciation & Risk",
+   "description": "What does Gila babi mean in Malaysian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "philippines-1": {
+   "title": "Putang ina mo Meaning in Filipino — Pronunciation & Risk",
+   "description": "What does Putang ina mo mean in Filipino? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "philippines-2": {
+   "title": "Putang ina mo, gago ka Meaning in Filipino",
+   "description": "Putang ina mo, gago ka in Filipino: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "philippines-3": {
+   "title": "Leche Meaning in Filipino — Pronunciation & How Strong It Is",
+   "description": "What does Leche mean in Filipino? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "philippines-4": {
+   "title": "Ina mo Meaning in Filipino — Pronunciation & Risk",
+   "description": "What does Ina mo mean in Filipino? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "philippines-5": {
+   "title": "Tanga Meaning in Filipino — Pronunciation & How Strong It Is",
+   "description": "What does Tanga mean in Filipino? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "philippines-6": {
+   "title": "Pangit Meaning in Filipino — Pronunciation & Risk",
+   "description": "What does Pangit mean in Filipino? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "philippines-7": {
+   "title": "Lumayas ka Meaning in Filipino — Pronunciation & Risk",
+   "description": "What does Lumayas ka mean in Filipino? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "philippines-8": {
+   "title": "Puñeta Meaning in Filipino — Pronunciation & Risk",
+   "description": "What does Puñeta mean in Filipino? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "philippines-9": {
+   "title": "Gago Meaning in Filipino — Pronunciation & How Strong It Is",
+   "description": "What does Gago mean in Filipino? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "philippines-10": {
+   "title": "Ulol ka Meaning in Filipino — Pronunciation & Risk",
+   "description": "What does Ulol ka mean in Filipino? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-1": {
+   "title": "Bhenchod Meaning in Hindi — Pronunciation & How Strong It Is",
+   "description": "What does Bhenchod mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-2": {
+   "title": "Madarchod Meaning in Hindi — Pronunciation & Risk",
+   "description": "What does Madarchod mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-3": {
+   "title": "Chutiya Meaning in Hindi — Pronunciation & How Strong It Is",
+   "description": "What does Chutiya mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-4": {
+   "title": "Teri maa ki Meaning in Hindi — Pronunciation & Risk",
+   "description": "What does Teri maa ki mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-5": {
+   "title": "Gadha Meaning in Hindi — Pronunciation & How Strong It Is",
+   "description": "What does Gadha mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-6": {
+   "title": "Badsurat Meaning in Hindi — Pronunciation & How Strong It Is",
+   "description": "What does Badsurat mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-7": {
+   "title": "Nikal Meaning in Hindi — Pronunciation & How Strong It Is",
+   "description": "What does Nikal mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-8": {
+   "title": "Saala Meaning in Hindi — Pronunciation & How Strong It Is",
+   "description": "What does Saala mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-9": {
+   "title": "Teri maa ki aankh Meaning in Hindi — Pronunciation & Risk",
+   "description": "What does Teri maa ki aankh mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "india-10": {
+   "title": "Kya BC Meaning in Hindi — Pronunciation & How Strong It Is",
+   "description": "What does Kya BC mean in Hindi? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-1": {
+   "title": "Kameena Meaning in Urdu — Pronunciation & How Strong It Is",
+   "description": "What does Kameena mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-2": {
+   "title": "Madarchod Meaning in Urdu — Pronunciation & How Strong It Is",
+   "description": "What does Madarchod mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-3": {
+   "title": "Ullu ka pattha Meaning in Urdu — Pronunciation & Risk",
+   "description": "What does Ullu ka pattha mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-4": {
+   "title": "Teri ammi Meaning in Urdu — Pronunciation & How Strong It Is",
+   "description": "What does Teri ammi mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-5": {
+   "title": "Bewakoof Meaning in Urdu — Pronunciation & How Strong It Is",
+   "description": "What does Bewakoof mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-6": {
+   "title": "Badsurti Meaning in Urdu — Pronunciation & How Strong It Is",
+   "description": "What does Badsurti mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-7": {
+   "title": "Dur ho ja Meaning in Urdu — Pronunciation & How Strong It Is",
+   "description": "What does Dur ho ja mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-8": {
+   "title": "Haramzada Meaning in Urdu — Pronunciation & How Strong It Is",
+   "description": "What does Haramzada mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-9": {
+   "title": "Haram ki aulaad Meaning in Urdu — Pronunciation & Risk",
+   "description": "What does Haram ki aulaad mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "pakistan-10": {
+   "title": "Yaar, pagal hai tu Meaning in Urdu — Pronunciation & Risk",
+   "description": "What does Yaar, pagal hai tu mean in Urdu? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-1": {
+   "title": "Shala Meaning in Bengali — Pronunciation & How Strong It Is",
+   "description": "What does Shala (শালা) mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-2": {
+   "title": "Madarchod Meaning in Bengali — Pronunciation & Risk",
+   "description": "What does Madarchod mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-3": {
+   "title": "Chhagol Meaning in Bengali — Pronunciation & Risk",
+   "description": "What does Chhagol (ছাগল) mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-4": {
+   "title": "Tor ma Meaning in Bengali — Pronunciation & How Strong It Is",
+   "description": "What does Tor ma (তোর মা) mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-5": {
+   "title": "Gadha Meaning in Bengali — Pronunciation & How Strong It Is",
+   "description": "What does Gadha (গাধা) mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-6": {
+   "title": "Kutsit Meaning in Bengali — Pronunciation & How Strong It Is",
+   "description": "What does Kutsit (কুৎসিত) mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-7": {
+   "title": "Ja Meaning in Bengali — Pronunciation & How Strong It Is",
+   "description": "What does Ja (যা) mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-8": {
+   "title": "Bal Meaning in Bengali — Pronunciation & How Strong It Is",
+   "description": "What does Bal (বাল) mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-9": {
+   "title": "Chodna Meaning in Bengali — Pronunciation & How Strong It Is",
+   "description": "What does Chodna (চোদনা) mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "bangladesh-10": {
+   "title": "Harami Meaning in Bengali — Pronunciation & How Strong It Is",
+   "description": "What does Harami (হারামি) mean in Bengali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-1": {
+   "title": "Huttho Meaning in Sinhala — Pronunciation & How Strong It Is",
+   "description": "What does Huttho (හුත්තෝ) mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-2": {
+   "title": "Pakaya Meaning in Sinhala — Pronunciation & How Strong It Is",
+   "description": "What does Pakaya (පකයා) mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-3": {
+   "title": "Ballo Meaning in Sinhala — Pronunciation & How Strong It Is",
+   "description": "What does Ballo (බල්ලෝ) mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-4": {
+   "title": "Umbe amma Meaning in Sinhala — Pronunciation & Risk",
+   "description": "What does Umbe amma mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-5": {
+   "title": "Modaya Meaning in Sinhala — Pronunciation & How Strong It Is",
+   "description": "What does Modaya (මෝඩයා) mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-6": {
+   "title": "Kætha Meaning in Sinhala — Pronunciation & How Strong It Is",
+   "description": "What does Kætha (කැත) mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-7": {
+   "title": "Palayang Meaning in Sinhala — Pronunciation & Risk",
+   "description": "What does Palayang (පලයං) mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-8": {
+   "title": "Ane Meaning in Sinhala — Pronunciation & How Strong It Is",
+   "description": "What does Ane (අනේ) mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-9": {
+   "title": "Wesi Meaning in Sinhala — Pronunciation & How Strong It Is",
+   "description": "What does Wesi (වේසි) mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "sri-lanka-10": {
+   "title": "Machang Meaning in Sinhala — Pronunciation & Risk",
+   "description": "What does Machang (මචං) mean in Sinhala? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-1": {
+   "title": "Muji Meaning in Nepali — Pronunciation & How Strong It Is",
+   "description": "What does Muji (मुजी) mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-2": {
+   "title": "Machikne Meaning in Nepali — Pronunciation & Risk",
+   "description": "What does Machikne mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-3": {
+   "title": "Randiko chhoro Meaning in Nepali — Pronunciation & Risk",
+   "description": "What does Randiko chhoro mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-4": {
+   "title": "Tero ama Meaning in Nepali — Pronunciation & Risk",
+   "description": "What does Tero ama mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-5": {
+   "title": "Gadha Meaning in Nepali — Pronunciation & How Strong It Is",
+   "description": "What does Gadha (गधा) mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-6": {
+   "title": "Kurup Meaning in Nepali — Pronunciation & How Strong It Is",
+   "description": "What does Kurup (कुरूप) mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-7": {
+   "title": "Bhag Meaning in Nepali — Pronunciation & How Strong It Is",
+   "description": "What does Bhag (भाग) mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-8": {
+   "title": "Sala Meaning in Nepali — Pronunciation & How Strong It Is",
+   "description": "What does Sala (साला) mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-9": {
+   "title": "Paji Meaning in Nepali — Pronunciation & How Strong It Is",
+   "description": "What does Paji (पाजी) mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "nepal-10": {
+   "title": "E muji Meaning in Nepali — Pronunciation & How Strong It Is",
+   "description": "What does E muji (ए मुजी) mean in Nepali? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "myanmar-1": {
+   "title": "Khwe ma Meaning in Burmese — Pronunciation & Risk",
+   "description": "What does Khwe ma (ခွေးမ) mean in Burmese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "myanmar-2": {
+   "title": "Min amay Meaning in Burmese — Pronunciation & Risk",
+   "description": "What does Min amay mean in Burmese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "myanmar-3": {
+   "title": "Nga ba thila ma shi Meaning in Burmese",
+   "description": "Nga ba thila ma shi in Burmese: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "myanmar-4": {
+   "title": "Min amay kyaung Meaning in Burmese — Pronunciation & Risk",
+   "description": "What does Min amay kyaung mean in Burmese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "myanmar-5": {
+   "title": "Lu maik Meaning in Burmese — Pronunciation & Risk",
+   "description": "What does Lu maik mean in Burmese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "myanmar-6": {
+   "title": "Yoke soe Meaning in Burmese — Pronunciation & Risk",
+   "description": "What does Yoke soe mean in Burmese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "myanmar-7": {
+   "title": "Htwet thwa Meaning in Burmese — Pronunciation & Risk",
+   "description": "What does Htwet thwa mean in Burmese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "myanmar-8": {
+   "title": "Shat Meaning in Burmese — Pronunciation & How Strong It Is",
+   "description": "What does Shat (ရှတ်) mean in Burmese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "myanmar-9": {
+   "title": "Khwe Meaning in Burmese — Pronunciation & How Strong It Is",
+   "description": "What does Khwe (ခွေး) mean in Burmese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "myanmar-10": {
+   "title": "Do Meaning in Burmese — Pronunciation & How Strong It Is",
+   "description": "What does Do (ဒို့) mean in Burmese? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-1": {
+   "title": "Ah chhkae Meaning in Khmer — Pronunciation & Risk",
+   "description": "What does Ah chhkae mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-2": {
+   "title": "Jey mae muh Meaning in Khmer — Pronunciation & Risk",
+   "description": "What does Jey mae muh mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-3": {
+   "title": "Kbot krobei Meaning in Khmer — Pronunciation & Risk",
+   "description": "What does Kbot krobei mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-4": {
+   "title": "Mae muh sva Meaning in Khmer — Pronunciation & Risk",
+   "description": "What does Mae muh sva mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-5": {
+   "title": "Ah pleu Meaning in Khmer — Pronunciation & How Strong It Is",
+   "description": "What does Ah pleu mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-6": {
+   "title": "Ah thoat Meaning in Khmer — Pronunciation & How Strong It Is",
+   "description": "What does Ah thoat mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-7": {
+   "title": "Tov haey Meaning in Khmer — Pronunciation & How Strong It Is",
+   "description": "What does Tov haey mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-8": {
+   "title": "Anh chheu Meaning in Khmer — Pronunciation & Risk",
+   "description": "What does Anh chheu mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-9": {
+   "title": "Khmang sasna Meaning in Khmer — Pronunciation & Risk",
+   "description": "What does Khmang sasna mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "cambodia-10": {
+   "title": "Ah kvet Meaning in Khmer — Pronunciation & How Strong It Is",
+   "description": "What does Ah kvet mean in Khmer? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-1": {
+   "title": "Bak sied Meaning in Lao — Pronunciation & How Strong It Is",
+   "description": "What does Bak sied mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-2": {
+   "title": "Ee mae mung Meaning in Lao — Pronunciation & Risk",
+   "description": "What does Ee mae mung mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-3": {
+   "title": "Bak kwai Meaning in Lao — Pronunciation & How Strong It Is",
+   "description": "What does Bak kwai mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-4": {
+   "title": "Mae mung ee hia Meaning in Lao — Pronunciation & Risk",
+   "description": "What does Mae mung ee hia mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-5": {
+   "title": "Bak ngoh Meaning in Lao — Pronunciation & How Strong It Is",
+   "description": "What does Bak ngoh mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-6": {
+   "title": "Ee moo Meaning in Lao — Pronunciation & How Strong It Is",
+   "description": "What does Ee moo mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-7": {
+   "title": "Pai hod Meaning in Lao — Pronunciation & How Strong It Is",
+   "description": "What does Pai hod mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-8": {
+   "title": "Hia Meaning in Lao — Pronunciation & How Strong It Is",
+   "description": "What does Hia mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-9": {
+   "title": "Bap lai Meaning in Lao — Pronunciation & How Strong It Is",
+   "description": "What does Bap lai mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "laos-10": {
+   "title": "Ai bak hia Meaning in Lao — Pronunciation & How Strong It Is",
+   "description": "What does Ai bak hia mean in Lao? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "singapore-1": {
+   "title": "Wah lau eh Meaning in Singlish — Pronunciation & Risk",
+   "description": "What does Wah lau eh mean in Singlish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "singapore-2": {
+   "title": "Chee bye Meaning in Singlish — Pronunciation & Risk",
+   "description": "What does Chee bye mean in Singlish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "singapore-3": {
+   "title": "Kena sai Meaning in Singlish — Pronunciation & Risk",
+   "description": "What does Kena sai mean in Singlish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "singapore-4": {
+   "title": "Kan ni na Meaning in Singlish — Pronunciation & Risk",
+   "description": "What does Kan ni na mean in Singlish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "singapore-5": {
+   "title": "Blur like sotong Meaning in Singlish — Pronunciation & Risk",
+   "description": "Blur like sotong in Singlish: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "singapore-6": {
+   "title": "Buay tahan Meaning in Singlish — Pronunciation & Risk",
+   "description": "What does Buay tahan mean in Singlish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "singapore-7": {
+   "title": "Pui Meaning in Singlish — Pronunciation & How Strong It Is",
+   "description": "What does Pui mean in Singlish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "singapore-8": {
+   "title": "Nabei Meaning in Singlish — Pronunciation & How Strong It Is",
+   "description": "What does Nabei mean in Singlish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "singapore-9": {
+   "title": "Kiasu Meaning in Singlish — Pronunciation & How Strong It Is",
+   "description": "What does Kiasu mean in Singlish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "singapore-10": {
+   "title": "Eh siao ah Meaning in Singlish — Pronunciation & Risk",
+   "description": "What does Eh siao ah mean in Singlish? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-1": {
+   "title": "Siktir Meaning in Kazakh — Pronunciation & How Strong It Is",
+   "description": "What does Siktir mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-2": {
+   "title": "Anangdy siktim Meaning in Kazakh — Pronunciation & Risk",
+   "description": "What does Anangdy siktim mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-3": {
+   "title": "Esek Meaning in Kazakh — Pronunciation & How Strong It Is",
+   "description": "What does Esek mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-4": {
+   "title": "Anang bir zhezde Meaning in Kazakh — Pronunciation & Risk",
+   "description": "What does Anang bir zhezde mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-5": {
+   "title": "Aqymaq Meaning in Kazakh — Pronunciation & How Strong It Is",
+   "description": "What does Aqymaq mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-6": {
+   "title": "Shoshqa Meaning in Kazakh — Pronunciation & How Strong It Is",
+   "description": "What does Shoshqa mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-7": {
+   "title": "Joğal Meaning in Kazakh — Pronunciation & How Strong It Is",
+   "description": "What does Joğal mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-8": {
+   "title": "Oy, bai Meaning in Kazakh — Pronunciation & How Strong It Is",
+   "description": "What does Oy, bai mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-9": {
+   "title": "Namyssyz Meaning in Kazakh — Pronunciation & Risk",
+   "description": "What does Namyssyz mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "kazakhstan-10": {
+   "title": "Ey, bala Meaning in Kazakh — Pronunciation & Risk",
+   "description": "What does Ey, bala mean in Kazakh? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "mongolia-1": {
+   "title": "Chik Meaning in Mongolian — Pronunciation & How Strong It Is",
+   "description": "What does Chik mean in Mongolian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "mongolia-2": {
+   "title": "Eejee ni chini Meaning in Mongolian — Pronunciation & Risk",
+   "description": "Eejee ni chini in Mongolian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "mongolia-3": {
+   "title": "Ilzhig temee Meaning in Mongolian — Pronunciation & Risk",
+   "description": "What does Ilzhig temee mean in Mongolian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "mongolia-4": {
+   "title": "Eejiin chini buz Meaning in Mongolian — Pronunciation & Risk",
+   "description": "Eejiin chini buz in Mongolian: pronunciation, literal meaning, risk rating and the setting that changes how strong it sounds."
+  },
+  "mongolia-5": {
+   "title": "Teneg Meaning in Mongolian — Pronunciation & Risk",
+   "description": "What does Teneg mean in Mongolian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "mongolia-6": {
+   "title": "Muuhai Meaning in Mongolian — Pronunciation & Risk",
+   "description": "What does Muuhai mean in Mongolian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "mongolia-7": {
+   "title": "Zail Meaning in Mongolian — Pronunciation & How Strong It Is",
+   "description": "What does Zail mean in Mongolian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "mongolia-8": {
+   "title": "Yamar yum be Meaning in Mongolian — Pronunciation & Risk",
+   "description": "What does Yamar yum be mean in Mongolian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "mongolia-9": {
+   "title": "Nokhoi khüü Meaning in Mongolian — Pronunciation & Risk",
+   "description": "What does Nokhoi khüü mean in Mongolian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "mongolia-10": {
+   "title": "Za, teneg ee Meaning in Mongolian — Pronunciation & Risk",
+   "description": "What does Za, teneg ee mean in Mongolian? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-1": {
+   "title": "Iflos Meaning in Uzbek — Pronunciation & How Strong It Is",
+   "description": "What does Iflos mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-2": {
+   "title": "Onangni... Meaning in Uzbek — Pronunciation & Risk",
+   "description": "What does Onangni... mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-3": {
+   "title": "Eshak Meaning in Uzbek — Pronunciation & How Strong It Is",
+   "description": "What does Eshak mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-4": {
+   "title": "Onang buzuq Meaning in Uzbek — Pronunciation & Risk",
+   "description": "What does Onang buzuq mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-5": {
+   "title": "Ahmoq Meaning in Uzbek — Pronunciation & How Strong It Is",
+   "description": "What does Ahmoq mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-6": {
+   "title": "Cho'chqa Meaning in Uzbek — Pronunciation & How Strong It Is",
+   "description": "What does Cho'chqa mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-7": {
+   "title": "Yo'qol Meaning in Uzbek — Pronunciation & How Strong It Is",
+   "description": "What does Yo'qol mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-8": {
+   "title": "Voy dod Meaning in Uzbek — Pronunciation & How Strong It Is",
+   "description": "What does Voy dod mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-9": {
+   "title": "Nomusiz Meaning in Uzbek — Pronunciation & How Strong It Is",
+   "description": "What does Nomusiz mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "uzbekistan-10": {
+   "title": "Ey, jinni Meaning in Uzbek — Pronunciation & Risk",
+   "description": "What does Ey, jinni mean in Uzbek? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-1": {
+   "title": "Pedar sag Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Pedar sag mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-2": {
+   "title": "Maadar... Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Maadar... mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-3": {
+   "title": "Khar Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Khar mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-4": {
+   "title": "Bi namus Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Bi namus mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-5": {
+   "title": "Ahmaq Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Ahmaq mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-6": {
+   "title": "Khook Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Khook mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-7": {
+   "title": "Gom sho Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Gom sho mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-8": {
+   "title": "Wai Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Wai mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-9": {
+   "title": "Kafir Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Kafir mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  },
+  "afghanistan-10": {
+   "title": "Bacheh Meaning in Dari — Pronunciation & How Strong It Is",
+   "description": "What does Bacheh mean in Dari? Pronunciation, literal meaning, risk rating and when it sounds friendly or hostile. Recognition, not permission."
+  }
+ }
+}

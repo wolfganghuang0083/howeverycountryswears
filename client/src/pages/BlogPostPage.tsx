@@ -16,6 +16,7 @@ import {
   type BlogPost,
   type TocItem,
 } from "@/lib/blog";
+import { getCountryBySlug } from "@/lib/data";
 import { Link, useParams } from "wouter";
 import { ArrowLeft, BookOpen, Compass, List } from "lucide-react";
 import { useEffect, useMemo, useRef, type ReactNode } from "react";
@@ -24,7 +25,7 @@ import NotFound from "@/pages/NotFound";
 import BlogPhraseEmbeds from "@/components/BlogPhraseEmbeds";
 import BlogSpecimenTag from "@/components/BlogSpecimenTag";
 import type { Locale } from "@/lib/i18n";
-import { trackBlogRead, trackPurchaseClick } from "@/lib/analytics";
+import { trackBlogRead, trackPurchaseClick, trackBlogBodyBookClick } from "@/lib/analytics";
 
 const SITE = "https://howeverycountryswears.com";
 
@@ -142,7 +143,7 @@ function BlogCta({ post, localePath }: { post: BlogPost; localePath: (p: string)
                   href={localePath(`/country/${id}`)}
                   className="inline-block text-sm font-bold no-underline bg-[#FFE500] border-2 border-[#1a1a1a] rounded-full px-3 py-1 shadow-[2px_2px_0px_#1a1a1a] hover:bg-[#FFF0F5]"
                 >
-                  {id}
+                  {getCountryBySlug(id)?.name ?? id}
                 </Link>
               </li>
             ))}
@@ -438,6 +439,25 @@ export default function BlogPostPage() {
           <BlogToc toc={toc} locale={post.lang || locale} />
 
           <div
+            onClick={(e) => {
+              // Inline Amazon links in the article body (dangerouslySetInnerHTML) — delegated tracking.
+              const a = (e.target as HTMLElement | null)?.closest?.("a");
+              if (!a) return;
+              const href = a.getAttribute("href") || "";
+              let host = "";
+              try {
+                host = new URL(href, window.location.origin).hostname.toLowerCase();
+              } catch {
+                return;
+              }
+              if (/(^|\.)amazon\.[a-z.]+$/.test(host) || /(^|\.)amzn\.(to|eu)$/.test(host)) {
+                trackBlogBodyBookClick({
+                  content_id: post.slug,
+                  country: post.countries?.[0],
+                  link_url: href,
+                });
+              }
+            }}
             className="blog-prose prose-hecs space-y-4 text-[#333] leading-relaxed
               [&_h1]:font-display [&_h1]:text-3xl [&_h1]:text-[#1a1a1a] [&_h1]:mt-8
               [&_h2]:font-display [&_h2]:text-2xl [&_h2]:text-[#1a1a1a] [&_h2]:mt-8 [&_h2]:mb-3
