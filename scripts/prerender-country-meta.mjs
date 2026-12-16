@@ -263,4 +263,8 @@ function main() {
   );
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main();
+  // zh-tw static <head> (self canonical + hreflang). Chained here so package.json "build" stays unchanged.
+  await import("./prerender-locale-meta.mjs");
+}

@@ -7,6 +7,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import { LocaleProvider } from "./contexts/LocaleContext";
 import { lazy, Suspense, useEffect } from "react";
 import { trackSpaPageView } from "@/lib/analytics";
+import LocaleHeadTags from "@/components/LocaleHeadTags";
 
 const Home = lazy(() => import("./pages/Home"));
 const CountryPage = lazy(() => import("./pages/CountryPage"));
@@ -48,6 +49,7 @@ function Router() {
   return (
     <>
       <GaSpaPageTracker />
+      <LocaleHeadTags />
       <Suspense fallback={<LoadingFallback />}>
       <Switch>
         {/* English (default) routes */}

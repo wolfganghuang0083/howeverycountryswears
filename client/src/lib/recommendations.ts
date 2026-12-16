@@ -22,13 +22,13 @@ export function getRecommendations(country: Country, allCountries: Country[]): {
     : undefined;
 
   // 2. Similar style — find countries from different regions with overlapping dominant_pattern keywords
-  const patternKeywords = country.dominant_pattern.toLowerCase().split(/[\s,\-+&]+/).filter(w => w.length > 3);
+  const patternKeywords = (country.dominant_pattern || "").toLowerCase().split(/[\s,\-+&]+/).filter(w => w.length > 3);
   const differentRegionCountries = others.filter(c => c.region_slug !== country.region_slug);
   
   let similarStyle: Country | undefined;
   if (patternKeywords.length > 0 && differentRegionCountries.length > 0) {
     const scored = differentRegionCountries.map(c => {
-      const cKeywords = c.dominant_pattern.toLowerCase().split(/[\s,\-+&]+/).filter(w => w.length > 3);
+      const cKeywords = (c.dominant_pattern || "").toLowerCase().split(/[\s,\-+&]+/).filter(w => w.length > 3);
       const overlap = patternKeywords.filter(k => cKeywords.some(ck => ck.includes(k) || k.includes(ck))).length;
       return { country: c, score: overlap };
     }).filter(s => s.score > 0).sort((a, b) => b.score - a.score);
@@ -53,7 +53,7 @@ export function getRecommendations(country: Country, allCountries: Country[]): {
   if (remainingCountries.length > 0) {
     // Prefer countries with zero pattern overlap
     const noOverlap = remainingCountries.filter(c => {
-      const cKeywords = c.dominant_pattern.toLowerCase().split(/[\s,\-+&]+/).filter(w => w.length > 3);
+      const cKeywords = (c.dominant_pattern || "").toLowerCase().split(/[\s,\-+&]+/).filter(w => w.length > 3);
       return patternKeywords.every(k => !cKeywords.some(ck => ck.includes(k) || k.includes(ck)));
     });
     const pool = noOverlap.length > 0 ? noOverlap : remainingCountries;
