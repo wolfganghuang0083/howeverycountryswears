@@ -7,9 +7,13 @@
  * dist/index.html, swap <title>, meta description, og/twitter title+description, og:url and
  * canonical, add WebPage JSON-LD, and put a crawlable summary inside #root (React replaces it on mount).
  *
- * Which pages: exactly the /phrase/* URLs in client/public/sitemap.xml (620 = the 62 free/preview
- * countries x 10). Book-locked countries (Part 8–11, except preview countries) are NOT prerendered,
- * so their locked phrases are not exposed as static HTML; those URLs keep today's behaviour.
+ * Which pages: the /phrase/* URLs in client/public/sitemap.xml (620 = 62 free countries x 10), PLUS
+ * every phrase of the 4 PREVIEW_COUNTRIES (egypt, kenya, mexico, samoa: 40 pages whose country pages
+ * are public and link to them, although the phrase URLs are not in the sitemap). Total 660.
+ * Other book-locked countries (Part 8–11) are NOT prerendered, so their locked phrases (4–10) are not
+ * exposed as static HTML; those URLs keep today's behaviour (200 SPA shell).
+ * Unknown /phrase/* URLs are deliberately NOT turned into 404s: real phrase pages outside the sitemap
+ * (locked countries) must keep working.
  * The build fails if a sitemap phrase URL does not resolve to a phrase in countries.json.
  *
  * Title/description format: client/src/lib/phraseMetaFormat.mjs (PROVISIONAL, pending KDP發行).
@@ -23,6 +27,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { esc } from "./prerender-country-meta.mjs";
+
+// Mirror of client/src/lib/data.ts PREVIEW_COUNTRIES.
+const PREVIEW_COUNTRIES = ["egypt", "kenya", "mexico", "samoa"];
 import { getPhraseMeta, splitPhraseId, PHRASE_SITE as SITE } from "../client/src/lib/phraseMetaFormat.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -114,6 +121,15 @@ function main() {
   const sm = fs.readFileSync(path.join(ROOT, "client", "public", "sitemap.xml"), "utf8");
   const ids = [...sm.matchAll(/<loc>https:\/\/howeverycountryswears\.com\/phrase\/([^<\/]+)<\/loc>/g)].map((m) => m[1]);
   if (!ids.length) throw new Error("[phrase-meta] no /phrase/ URLs in client/public/sitemap.xml");
+  const sitemapCount = ids.length;
+  // Preview countries: public pages, linked from their prerendered country pages, but absent from the sitemap.
+  for (const c of countries) {
+    if (!PREVIEW_COUNTRIES.includes(c.slug)) continue;
+    for (const k of c.cards) {
+      const id = `${c.slug}-${k.number}`;
+      if (!ids.includes(id)) ids.push(id);
+    }
+  }
   if (new Set(ids).size !== ids.length) throw new Error("[phrase-meta] duplicate /phrase/ URLs in sitemap");
 
   let n = 0;
@@ -138,7 +154,7 @@ function main() {
     n++;
   }
   console.log(
-    `OK phrase html=${n} (sitemap /phrase/ urls=${ids.length}) longest title=${longestTitle} longest description=${longestDesc} ${Date.now() - t0}ms`,
+    `OK phrase html=${n} (sitemap /phrase/ urls=${sitemapCount}, preview-country phrases=${ids.length - sitemapCount}) longest title=${longestTitle} longest description=${longestDesc} ${Date.now() - t0}ms`,
   );
 }
 
