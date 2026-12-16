@@ -5,6 +5,7 @@ import { getCountryBySlug, getPhraseById, getPartBySlug } from "@/lib/data";
 const SITE = "https://howeverycountryswears.com";
 const MARK = "data-locale-hreflang";
 let zhApplied = false;
+let untranslatedApplied = false;
 
 /**
  * Client-side mirror of scripts/prerender-locale-meta.mjs for SPA navigations.
@@ -40,6 +41,23 @@ export function localePairFor(pathname: string): Pair {
   return { enPath: rest, zhPath: rest === "/" ? "/zh-tw" : "/zh-tw" + rest, zh };
 }
 
+/**
+ * Untranslated locale pages (option 2, Albedo 12/16): /es/* other than the blog, and /zh-tw/about,
+ * carry English content, so their canonical + og:url point at the matching English page.
+ * Returns the absolute English URL, or null. Mirrors the static pages written by
+ * scripts/prerender-locale-meta.mjs. /es/about and /zh-tw/about -> /about.
+ */
+export function untranslatedCanonicalFor(pathname: string): string | null {
+  const path = stripTrailing(pathname.split("?")[0].split("#")[0] || "/");
+  if (path === "/zh-tw/about") return SITE + "/about";
+  if (path !== "/es" && !path.startsWith("/es/")) return null;
+  const rest = path.slice("/es".length) || "/";
+  if (rest === "/about") return SITE + "/about";
+  const pair = localePairFor(rest);
+  if (!pair || pair.zh) return null;
+  return pair.enPath === "/" ? SITE : SITE + pair.enPath;
+}
+
 export default function LocaleHeadTags() {
   const [location] = useLocation();
   // useLayoutEffect: runs before CountryPage's passive effect snapshots the canonical, so an
@@ -58,18 +76,20 @@ export default function LocaleHeadTags() {
       // English country pages: CountryPage sets and restores its own canonical afterwards.
       const enCountry = /^\/country\/[a-z0-9-]+$/.test(path);
       if (!enCountry && canonical) canonical.setAttribute("href", SITE);
-      if (zhApplied) {
+      if (zhApplied || untranslatedApplied) {
         if (enCountry && canonical) canonical.setAttribute("href", SITE);
         if (og) og.setAttribute("content", SITE);
         document.documentElement.lang = "en";
         zhApplied = false;
+        untranslatedApplied = false;
       }
-    } else if (!zh && isBlog && zhApplied) {
+    } else if (!zh && isBlog && (zhApplied || untranslatedApplied)) {
       // SPA blog pages keep the shell canonical (SITE); drop the zh-tw one.
       if (canonical) canonical.setAttribute("href", SITE);
       if (og) og.setAttribute("content", SITE);
       document.documentElement.lang = "en";
       zhApplied = false;
+      untranslatedApplied = false;
     }
     if (!pair) return;
     const enUrl = SITE + pair.enPath;
@@ -87,6 +107,15 @@ export default function LocaleHeadTags() {
   // After CountryPage's cleanup (which restores the canonical it snapshotted) has run.
   useEffect(() => {
     const pair = localePairFor(location);
+    const untranslated = untranslatedCanonicalFor(location);
+    if (untranslated) {
+      const c = document.head.querySelector("link[rel=canonical]");
+      const o = document.head.querySelector('meta[property="og:url"]');
+      if (c) c.setAttribute("href", untranslated);
+      if (o) o.setAttribute("content", untranslated);
+      untranslatedApplied = true;
+      return;
+    }
     if (!pair || !pair.zh) return;
     const zhUrl = SITE + pair.zhPath;
     const canonical = document.head.querySelector("link[rel=canonical]");
@@ -95,6 +124,7 @@ export default function LocaleHeadTags() {
     if (og) og.setAttribute("content", zhUrl);
     document.documentElement.lang = "zh-TW";
     zhApplied = true;
+    untranslatedApplied = false;
   }, [location]);
   return null;
 }
