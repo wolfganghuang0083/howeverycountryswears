@@ -86,6 +86,15 @@
       }
     },
     {
+      "src": "^/phrase(?:/.*)?$",
+      "dest": "/404.html",
+      "status": 404,
+      "headers": {
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Robots-Tag": "noindex, nofollow"
+      }
+    },
+    {
       "src": "^(?:/((?!api/|(?:es|zh-tw)/blog(?:/|$)|blog(?:/|$)).*))$",
       "dest": "/index.html",
       "check": true

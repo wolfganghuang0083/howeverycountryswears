@@ -11,6 +11,8 @@ import { useAuth } from "@/_core/hooks/useAuth";
 import { trpc } from "@/lib/trpc";
 import { getLoginUrl } from "@/const";
 import { useLocale } from "@/contexts/LocaleContext";
+import { applyHeadMeta } from "@/lib/countryMeta";
+import { getPhraseMeta } from "@/lib/phraseMetaFormat.mjs";
 
 function StarDisplay({ value, size = 14 }: { value: number; size?: number }) {
   return (
@@ -86,6 +88,12 @@ export default function PhrasePage() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
+    // English: same title/description/canonical as the prerendered HTML
+    // (scripts/prerender-phrase-meta.mjs), format in lib/phraseMetaFormat.mjs (PROVISIONAL, pending KDP發行).
+    if (result && locale === "en") {
+      const meta = getPhraseMeta(result.country, result.card);
+      return applyHeadMeta({ title: meta.title, description: meta.description, canonical: meta.canonical });
+    }
     if (result) {
       const { country, card } = result;
       document.title = isZhTw
@@ -97,7 +105,7 @@ export default function PhrasePage() {
         ? '全球髒話文化指南 — 1,000 個片語，100 個國家'
         : 'How Every Country Swears \u2014 1,000 Phrases, 100 Countries';
     };
-  }, [id, result, isZhTw]);
+  }, [id, result, isZhTw, locale]);
 
   const countries = getAllCountries(locale);
 

@@ -1,7 +1,7 @@
 // Serves HTML to non-search-engine bot UAs (routed here by vercel.json `has: user-agent`)
 // (no DB logging). The response must be byte-identical to what the static route serves:
 //   filesystem (dist/<path>/index.html, dist/index.html for "/") -> SPA fallback (dist/index.html)
-//   -> 404.html for unknown /country/* (see vercel.json) -> platform 404 for blog paths.
+//   -> 404.html for unknown /country/* and /phrase/* (see vercel.json) -> platform 404 for blog paths.
 // Logging runs after the response and never fails the page.
 import { readFile } from "node:fs/promises";
 import path from "node:path";
@@ -18,6 +18,8 @@ const DIST_CANDIDATES = [path.join(process.cwd(), "dist"), path.join(HERE, "..",
 const SPA_FALLBACK_RE = /^\/((?!api\/|(?:es|zh-tw)\/blog(?:\/|$)|blog(?:\/|$)).*)$/;
 // English /country/* only: locale country pages are not prerendered and still use the SPA shell.
 const COUNTRY_EN_RE = /^\/country(?:\/.*)?$/;
+// English /phrase/*: prerendered files are served from the filesystem above; anything else is a 404.
+const PHRASE_EN_RE = /^\/phrase(?:\/.*)?$/;
 const CZECHIA_RE = /^\/(?:(es|zh-tw)\/)?country\/czechia\/?$/i;
 
 export function normalizePath(rawPath) {
@@ -55,6 +57,8 @@ async function resolveHtml(rawPath) {
   }
   // Unknown English country URLs must not fall through to the homepage shell.
   if (COUNTRY_EN_RE.test(p)) return null;
+  // Unknown English phrase URLs must not fall through to the homepage shell.
+  if (PHRASE_EN_RE.test(p)) return null;
   if (SPA_FALLBACK_RE.test(p)) return readFirst("index.html");
   return null; // -> 404 like the platform
 }
